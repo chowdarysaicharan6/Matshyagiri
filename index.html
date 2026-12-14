@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathsyagiri Bio Energy | Powering India's Clean Energy Transition</title>
+    <meta name="description" content="Mathsyagiri Bio Energy Pvt Ltd - Leading CBG, Bio-Methanisation & Bio-CNG Bottling company in Telangana. Part of the Atirath Holdings CBG Platform. CIN: U35201TS2026PTC220110">
+    <!-- Favicon using your logo -->
+    <link rel="icon" type="image/jpeg" href="assets/images/Matshyagiri logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // PREMIUM THEME: Teal + Gold + Slate
+                        'brand-50': '#f0fdfa',
+                        'brand-100': '#ccfbf1',
+                        'brand-200': '#99f6e4',
+                        'brand-500': '#14b8a6',
+                        'brand-600': '#0d9488',
+                        'brand-700': '#0f766e',
+                        'brand-900': '#134e4a',
+                        'gold-300': '#fcd34d',
+                        'gold-400': '#fbbf24',
+                        'gold-500': '#f59e0b',
+                        'gold-600': '#d97706',
+                        'ink-800': '#111c2e',
+                        'ink-900': '#0b1220',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+
+        /* Ticker */
+        .ticker-wrap { width: 100%; overflow: hidden; background: #0b1220; padding: 8px 0; }
+        .ticker { display: inline-block; white-space: nowrap; animation: ticker 35s linear infinite; }
+        .ticker-item { display: inline-block; padding: 0 2rem; color: #e2e8f0; font-size: 0.85rem; font-weight: 500; }
+        .ticker-item i { color: #f59e0b; margin-right: 6px; }
+        @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* Hero - dark slate + teal overlay */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(11,18,32,0.93) 0%, rgba(15,118,110,0.82) 100%),
+                        url('assets/images/hero-bg.jpg') center/cover no-repeat;
+            min-height: 85vh;
+        }
+
+        .section-divider { width: 60px; height: 4px; background: #f59e0b; margin: 0 auto 1.5rem; border-radius: 2px; }
+
+        .value-card { transition: all 0.3s ease; border: 1px solid #e5e7eb; }
+        .value-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(13,148,136,0.18); border-color: #0d9488; }
+
+        .icon-circle { width: 56px; height: 56px; background: #ccfbf1; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; }
+        .icon-circle i { color: #0d9488; font-size: 1.4rem; }
+        .icon-circle.gold { background: #fef3c7; }
+        .icon-circle.gold i { color: #d97706; }
+
+        .stat-number { font-size: 2rem; font-weight: 800; color: #134e4a; line-height: 1; }
+        .stat-label { font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 4px; }
+
+        .btn-primary { background: #0d9488; color: white; padding: 12px 28px; border-radius: 6px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; }
+        .btn-primary:hover { background: #0f766e; transform: translateY(-2px); }
+        .btn-gold { background: #f59e0b; color: #0b1220; padding: 12px 28px; border-radius: 6px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; }
+        .btn-gold:hover { background: #d97706; color: white; transform: translateY(-2px); }
+        .btn-secondary { background: transparent; color: white; padding: 12px 28px; border-radius: 6px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; border: 2px solid rgba(255,255,255,0.6); transition: all 0.3s; }
+        .btn-secondary:hover { background: white; color: #0f766e; border-color: white; }
+
+        .nav-link.active { color: #0d9488; font-weight: 600; }
+
+        .about-img-wrapper { border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.18); border: 1px solid #e2e8f0; }
+        .vm-card { background: white; border-radius: 12px; padding: 2rem; border-top: 4px solid #0d9488; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+
+        .footer-bg { background: #0b1220; }
+        .footer-link { color: #94a3b8; transition: color 0.3s; }
+        .footer-link:hover { color: #fbbf24; }
+
+        /* Green/Teal CTA action bar (from Atirath platform) */
+        .cta-bar { background: linear-gradient(90deg, #0f766e 0%, #0d9488 100%); }
+        .cta-bar a { color: white; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 6px; transition: background 0.3s; }
+        .cta-bar a:hover { background: rgba(255,255,255,0.15); }
+
+        /* Hero image caption */
+        .hero-card-img { position: relative; }
+        .hero-card-img .caption {
+            position: absolute; bottom: 0; left: 0; right: 0;
+            background: linear-gradient(transparent, rgba(11,18,32,0.85));
+            color: white; font-weight: 700; padding: 2.5rem 1.25rem 1rem;
+            display: flex; align-items: center; gap: 10px; border-radius: 0 0 12px 12px;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Top Ticker Bar (merged with Atirath Holdings platform info) -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span class="ticker-item"><i class="fa-solid fa-industry"></i> Bio-Gas / Bio-Methanisation / Bio-CNG Bottling</span>
+            <span class="ticker-item"><i class="fa-solid fa-leaf"></i> CIN: U35201TS2026PTC220110</span>
+            <span class="ticker-item"><i class="fa-solid fa-location-dot"></i> Athmakur, Nalgonda, Telangana - 508111</span>
+            <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+            <span class="ticker-item"><i class="fa-solid fa-recycle"></i> Agri-Residue to Clean Fuel</span>
+            <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+            <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+            <span class="ticker-item"><i class="fa-solid fa-users"></i> 15,000+ Rural Jobs Created</span>
+            <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+            <span class="ticker-item"><i class="fa-solid fa-industry"></i> Bio-Gas / Bio-Methanisation / Bio-CNG Bottling</span>
+            <span class="ticker-item"><i class="fa-solid fa-leaf"></i> CIN: U35201TS2026PTC220110</span>
+            <span class="ticker-item"><i class="fa-solid fa-location-dot"></i> Athmakur, Nalgonda, Telangana - 508111</span>
+            <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+            <span class="ticker-item"><i class="fa-solid fa-recycle"></i> Agri-Residue to Clean Fuel</span>
+            <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+            <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+            <span class="ticker-item"><i class="fa-solid fa-users"></i> 15,000+ Rural Jobs Created</span>
+            <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <img src="assets/images/Matshyagiri logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-12 h-12 rounded-full object-contain ring-1 ring-brand-100">
+                    <div>
+                        <h1 class="text-lg font-bold text-ink-900 leading-tight">MATHSYAGIRI</h1>
+                        <p class="text-xs text-brand-600 font-medium tracking-wide">BIO ENERGY PVT LTD</p>
+                    </div>
+                </div>
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link active text-gray-700 hover:text-brand-600 transition text-sm font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Profile</a>
+                    <a href="solutions.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">CBG Plant</a>
+                    <a href="sustainability.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Careers</a>
+                    <a href="gallery.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Gallery</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Contact</a>
+                </div>
+                <button id="menu-btn" class="lg:hidden text-gray-700"><i class="fa-solid fa-bars text-2xl"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t px-4 py-4 space-y-3">
+            <a href="index.html" class="block text-gray-700 font-medium">Home</a>
+            <a href="about.html" class="block text-gray-700 font-medium">Profile</a>
+            <a href="solutions.html" class="block text-gray-700 font-medium">CBG Plant</a>
+            <a href="gallery.html" class="block text-gray-700 font-medium">Gallery</a>
+            <a href="sustainability.html" class="block text-gray-700 font-medium">Careers</a>
+            <a href="contact.html" class="block text-gray-700 font-medium">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white space-y-6">
+                    <div class="inline-block bg-white/10 backdrop-blur border border-white/20 px-4 py-2 rounded-full text-sm font-medium">
+                        <i class="fa-solid fa-award text-gold-400 mr-2"></i> Incorporated July 2026 | Telangana, India
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight">
+                        Powering India's<br>
+                        <span class="text-gold-400">Clean Energy Transition</span>
+                    </h1>
+                    <p class="text-lg text-slate-200 max-w-lg leading-relaxed">
+                        Mathsyagiri Bio Energy engineers, develops and operates utility-scale Compressed Bio Gas (CBG) plants, converting agricultural residues and organic waste into certified high-purity green transport fuel.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="solutions.html" class="btn-gold">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="about.html" class="btn-secondary">Our Profile <i class="fa-solid fa-play"></i></a>
+                    </div>
+                    <div class="flex flex-wrap gap-8 pt-8 border-t border-white/20">
+                        <div><div class="stat-number text-white">1000+</div><div class="stat-label text-slate-300">TPD Capacity</div></div>
+                        <div><div class="stat-number text-white">100%</div><div class="stat-label text-slate-300">Green Energy</div></div>
+                        <div><div class="stat-number text-white">15000+</div><div class="stat-label text-slate-300">Rural Jobs</div></div>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
+                        <div class="hero-card-img">
+                            <img src="assets/images/hero-bg.jpg" alt="Mathsyagiri CBG Plant" class="rounded-xl w-full h-80 object-cover">
+                            <div class="caption"><i class="fa-solid fa-handshake text-gold-400"></i> Partnership Ceremony</div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div>
+                                <h3 class="text-white font-bold text-lg">Nalgonda CBG Facility</h3>
+                                <p class="text-slate-300 text-sm">Telangana, India</p>
+                            </div>
+                            <div class="flex gap-2">
+                                <span class="w-3 h-3 bg-gold-400 rounded-full"></span>
+                                <span class="w-3 h-3 bg-white/40 rounded-full"></span>
+                                <span class="w-3 h-3 bg-white/40 rounded-full"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats Band (from Atirath platform figures) -->
+    <section class="py-14 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div><div class="stat-number">50+</div><div class="stat-label">CBG Plants (Platform)</div></div>
+                <div><div class="stat-number">1,000 TPD</div><div class="stat-label">Processing Capacity</div></div>
+                <div><div class="stat-number">2</div><div class="stat-label">States - AP &amp; Telangana</div></div>
+                <div><div class="stat-number">15,000+</div><div class="stat-label">Rural Livelihoods</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="about-img-wrapper">
+                    <img src="assets/images/hero-bg.jpg" alt="Mathsyagiri Bio Energy Plant" class="w-full h-96 object-cover">
+                </div>
+                <div>
+                    <span class="inline-block bg-brand-100 text-brand-700 px-4 py-1 rounded-full text-sm font-semibold mb-4">About Us</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-ink-900 mb-6">
+                        Committed to Building <span class="text-brand-600">India's Clean Energy Future</span>
+                    </h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Mathsyagiri Bio Energy Private Limited is a progressive clean energy enterprise headquartered in Athmakur, Nalgonda, Telangana, and is committed to redefining the nation's energy future through sustainable bioenergy solutions. Established with the vision of fostering a cleaner and greener tomorrow, the company focuses on the development of world-class Compressed Bio-Gas (CBG) infrastructure across the country.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Driven by innovation and sustainability, Mathsyagiri transforms renewable biomass resources, including <strong>Napier grass, agricultural residues, and organic waste</strong>, into high-quality Compressed Bio-Gas. By harnessing these resources, the company contributes to reducing greenhouse gas emissions, generating rural employment opportunities, and supporting India's transition toward a low-carbon economy.
+                    </p>
+                    <a href="about.html" class="btn-primary">Learn More About Us <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-ink-900">Vision &amp; Mission</h2>
+                <div class="section-divider mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="vm-card">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-brand-100 rounded-full flex items-center justify-center"><i class="fa-solid fa-eye text-brand-600"></i></div>
+                        <h3 class="text-xl font-bold text-ink-900">Our Vision</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">To architect the definitive benchmark for green gas energy infrastructure across India, transforming regional agricultural challenges into grid-resilient clean energy assets. We envision an economically empowered rural landscape seamlessly integrated with the nation's clean transport ecosystem, driving energy autonomy through robust circular mechanisms.</p>
+                </div>
+                <div class="vm-card" style="border-top-color:#f59e0b;">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center"><i class="fa-solid fa-bullseye text-gold-600"></i></div>
+                        <h3 class="text-xl font-bold text-ink-900">Our Mission</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">To deploy state-of-the-art commercial-scale anaerobic digestion processing facilities optimized for stability, safety, and continuous operational performance. By converting unutilized crop residue and organic biomass into bio-methane, we directly contribute to the reduction of structural carbon emissions, mitigate environmental hazard management bottlenecks, and secure commercial-grade distribution networks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-ink-900">Our Core Values</h2>
+                <div class="section-divider mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="value-card bg-white rounded-xl p-8 text-center">
+                    <div class="icon-circle"><i class="fa-solid fa-recycle"></i></div>
+                    <h3 class="text-lg font-bold text-ink-900 mb-3">Circular Economic Focus</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">We systematically maximize output loops. Process streams simultaneously yield critical carbon-neutral vehicle fuels and ultra-pure, premium organic soil bio-enrichments to rejuvenate localized farming belts.</p>
+                </div>
+                <div class="value-card bg-white rounded-xl p-8 text-center">
+                    <div class="icon-circle gold"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h3 class="text-lg font-bold text-ink-900 mb-3">Regulatory Alignment</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Strategically structured to reinforce and accelerate India's sovereign sustainable mandates, specifically driving execution frameworks highlighted within the national SATAT initiative.</p>
+                </div>
+                <div class="value-card bg-white rounded-xl p-8 text-center">
+                    <div class="icon-circle"><i class="fa-solid fa-gears"></i></div>
+                    <h3 class="text-lg font-bold text-ink-900 mb-3">Engineering Excellence</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Through disciplined technological selection, automated continuous monitoring systems, and standardized raw stock input preparation, we guarantee predictive industrial plant performance models.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedstock: Napier Grass (added from Atirath platform) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="inline-block bg-amber-100 text-gold-600 px-4 py-1 rounded-full text-sm font-semibold mb-4">Feedstock Program</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-ink-900 mb-6">
+                        <span class="text-brand-600">Napier Grass</span> &amp; Agri-Residue Sourcing
+                    </h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Our plants run on a dual-feedstock model — high-yield energy crops such as Napier grass cultivated on marginal farmland, combined with seasonal agricultural residues. This ensures year-round digester stability while creating a dependable additional income stream for local farmers.
+                    </p>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-brand-600 mt-1"></i> Contract-based Napier grass farming with zero upfront farmer cost</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-brand-600 mt-1"></i> Crop-residue procurement that eliminates stubble burning</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-brand-600 mt-1"></i> Guaranteed buy-back &amp; assured monthly payments</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-brand-600 mt-1"></i> Premium organic manure returned to farming belts</li>
+                    </ul>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <div class="value-card bg-slate-50 rounded-xl p-8 text-center">
+                        <div class="icon-circle"><i class="fa-solid fa-seedling"></i></div>
+                        <h3 class="text-lg font-bold text-ink-900 mb-2">Energy Crops</h3>
+                        <p class="text-gray-600 text-sm">Napier grass delivers 3-4x higher biogas yield per acre than conventional crop residue.</p>
+                    </div>
+                    <div class="value-card bg-slate-50 rounded-xl p-8 text-center mt-0 sm:mt-10">
+                        <div class="icon-circle gold"><i class="fa-solid fa-tractor"></i></div>
+                        <h3 class="text-lg font-bold text-ink-900 mb-2">Farm Income</h3>
+                        <p class="text-gray-600 text-sm">Turning waste and fallow land into recurring, drought-resistant rural revenue.</p>
+                    </div>
+                    <div class="value-card bg-slate-50 rounded-xl p-8 text-center">
+                        <div class="icon-circle"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                        <h3 class="text-lg font-bold text-ink-900 mb-2">No Stubble Burning</h3>
+                        <p class="text-gray-600 text-sm">Agri-residue is collected and monetized instead of being burnt in the field.</p>
+                    </div>
+                    <div class="value-card bg-slate-50 rounded-xl p-8 text-center mt-0 sm:mt-10">
+                        <div class="icon-circle gold"><i class="fa-solid fa-store"></i></div>
+                        <h3 class="text-lg font-bold text-ink-900 mb-2">Bio-Manure Output</h3>
+                        <p class="text-gray-600 text-sm">Digested bioslurry is processed into premium organic soil enrichment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Alignment -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-ink-900">Strategic Alignment with India's Energy Transition</h2>
+                <div class="section-divider mt-4"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Contributing to national renewable energy and sustainability goals</p>
+            </div>
+            <div class="max-w-4xl mx-auto mb-12">
+                <p class="text-gray-600 leading-relaxed mb-4">India is undergoing a significant transformation in its energy landscape, with a strong national focus on sustainability, energy security, and environmental stewardship. <strong>Mathsyagiri Bio Energy Private Limited</strong> is proud to contribute to this transition by developing large-scale Compressed Bio-Gas (CBG) infrastructure that supports the country's long-term clean energy ambitions.</p>
+                <p class="text-gray-600 leading-relaxed">Our projects strengthen India's energy security by reducing dependence on fossil fuels. Through sustainable bioenergy production, we actively support the nation's carbon reduction and Net Zero objectives. We also promote scientific waste management and environmentally responsible agricultural practices. By establishing a structured biomass ecosystem, we generate additional income opportunities for farmers and rural communities — in direct support of the <strong>Viksit Bharat</strong> vision.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="value-card bg-white rounded-xl p-8 text-center">
+                    <div class="icon-circle"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="text-lg font-bold text-ink-900 mb-3">Energy Security</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Strengthening India's energy security by reducing dependence on fossil fuels through sustainable bioenergy production.</p>
+                </div>
+                <div class="value-card bg-white rounded-xl p-8 text-center">
+                    <div class="icon-circle gold"><i class="fa-solid fa-leaf"></i></div>
+                    <h3 class="text-lg font-bold text-ink-900 mb-3">Net Zero Objectives</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Actively supporting the nation's carbon reduction and Net Zero objectives through clean energy initiatives.</p>
+                </div>
+                <div class="value-card bg-white rounded-xl p-8 text-center">
+                    <div class="icon-circle"><i class="fa-solid fa-recycle"></i></div>
+                    <h3 class="text-lg font-bold text-ink-900 mb-3">Waste Management</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Promoting scientific waste management and environmentally responsible agricultural practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get In Touch -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-ink-900">Get In Touch</h2>
+                <div class="section-divider mt-4"></div>
+                <p class="text-gray-600">Have questions? Reach out to us</p>
+            </div>
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 border border-slate-100">
+                <h3 class="text-2xl font-bold text-ink-900 text-center mb-8">Send Us a Message</h3>
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div><label class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label><input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none transition" placeholder="Your Name"></div>
+                        <div><label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label><input type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none transition" placeholder="your@email.com"></div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div><label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label><input type="tel" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none transition" placeholder="+91 XXXXX XXXXX"></div>
+                        <div><label class="block text-sm font-medium text-gray-700 mb-2">Inquiry Type *</label><select required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none transition"><option value="">Select an option</option><option>Plant Inquiry</option><option>Partnership</option><option>CBG Supply</option><option>Feedstock / Napier Grass Supply</option><option>Investor Relations</option><option>Careers</option></select></div>
+                    </div>
+                    <div><label class="block text-sm font-medium text-gray-700 mb-2">Message *</label><textarea rows="5" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none transition" placeholder="How can we help you?"></textarea></div>
+                    <button type="submit" class="w-full btn-primary justify-center text-lg py-4"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Green CTA Action Bar (from Atirath platform) -->
+    <div class="cta-bar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2 py-2">
+            <div class="flex flex-wrap items-center gap-1">
+                <a href="contact.html"><i class="fa-solid fa-industry"></i> Plant Inquiry</a>
+                <a href="contact.html"><i class="fa-solid fa-handshake"></i> Partnership</a>
+                <a href="contact.html"><i class="fa-solid fa-envelope"></i> Get in Touch <i class="fa-solid fa-angles-right text-xs"></i></a>
+                <a href="sustainability.html"><i class="fa-solid fa-briefcase"></i> Apply Now <i class="fa-solid fa-angles-right text-xs"></i></a>
+            </div>
+            <div class="flex gap-2">
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-facebook-f text-xs"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-twitter text-xs"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-instagram text-xs"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-linkedin-in text-xs"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-youtube text-xs"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-bg text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="assets/images/Matshyagiri logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-11 h-11 rounded-full object-contain bg-white p-1">
+                        <div>
+                            <h4 class="font-bold text-white">MATHSYAGIRI</h4>
+                            <p class="text-xs text-slate-400">BIO ENERGY PVT LTD</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Mathsyagiri Bio Energy Private Limited is a clean fuel energy company committed to redefining the manufacturing &amp; distribution of alternative future energy. We're driving the future energy revolution for a green planet &amp; energy independence.</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-twitter text-sm"></i></a>
+                        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+                        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-youtube text-sm"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="solutions.html" class="footer-link">CBG Manufacturing Plant</a></li>
+                        <li><a href="about.html" class="footer-link">Profile</a></li>
+                        <li><a href="solutions.html" class="footer-link">Napier Grass</a></li>
+                        <li><a href="sustainability.html" class="footer-link">Viksit Bharat Scheme</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="about.html" class="footer-link">Leadership</a></li>
+                        <li><a href="sustainability.html" class="footer-link">Careers</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">CSR Policy</a></li>
+                        <li><a href="#" class="footer-link">Partnership Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-sm">&copy; 2026 Mathsyagiri Bio Energy Private Limited. All rights reserved.</p>
+                <p class="text-slate-400 text-sm">Made with <i class="fa-solid fa-heart text-gold-500"></i> for a greener India</p>
+            </div>
+            <div class="mt-8 pt-6 border-t border-white/10 text-center">
+                <p class="text-slate-500 text-xs">CIN: U35201TS2026PTC220110 | PAN: AAVCM2686A | TAN: HYDM34086D | Registered Office: H NO:- 4-84, PEESARI VARI GUDAM, Athmakur, Nalgonda, Telangana - 508111</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919876543210" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-brand-600 rounded-full flex items-center justify-center shadow-lg hover:bg-brand-700 transition z-50"><i class="fa-brands fa-whatsapp text-white text-2xl"></i></a>
+
+    <!-- Scroll to Top -->
+    <button id="scroll-top" class="fixed bottom-6 left-6 w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center shadow-lg hover:bg-gold-600 transition z-50 hidden"><i class="fa-solid fa-arrow-up text-ink-900"></i></button>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Scroll to top
+        const scrollTopBtn = document.getElementById('scroll-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) scrollTopBtn.classList.remove('hidden');
+            else scrollTopBtn.classList.add('hidden');
+        });
+        scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // Mobile menu fallback (works even if js/script.js is not loaded)
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        }
+    </script>
+</body>
+</html>

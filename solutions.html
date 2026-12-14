@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBG Plant | Mathsyagiri Bio Energy — 20 TPD Compressed Biogas Facility</title>
+    <meta name="description" content="Mathsyagiri Bio Energy - Flagship 20 TPD Compressed Biogas (CBG) plant at Athmakur, Nalgonda, Telangana. Feedstock wheel, plant layout, site selection criteria, processing sequence & impact. Part of India's largest decentralized CBG platform.">
+    <link rel="icon" type="image/jpeg" href="assets/images/Matshyagiri%20logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: {
+            'brand-50':'#f0fdfa','brand-100':'#ccfbf1','brand-200':'#99f6e4','brand-500':'#14b8a6',
+            'brand-600':'#0d9488','brand-700':'#0f766e','brand-900':'#134e4a',
+            'gold-300':'#fcd34d','gold-400':'#fbbf24','gold-500':'#f59e0b','gold-600':'#d97706',
+            'ink-800':'#111c2e','ink-900':'#0b1220' }}}}
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .ticker-wrap { width:100%; overflow:hidden; background:#0b1220; padding:8px 0; }
+        .ticker { display:inline-block; white-space:nowrap; animation:ticker 35s linear infinite; }
+        .ticker-item { display:inline-block; padding:0 2rem; color:#e2e8f0; font-size:0.85rem; font-weight:500; }
+        .ticker-item i { color:#f59e0b; margin-right:6px; }
+        @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
+        .section-divider { width:60px; height:4px; background:#f59e0b; margin:0 auto 1.5rem; border-radius:2px; }
+        .value-card { transition:all .3s ease; border:1px solid #e5e7eb; }
+        .value-card:hover { transform:translateY(-5px); box-shadow:0 20px 40px rgba(13,148,136,0.18); border-color:#0d9488; }
+        .icon-circle { width:56px; height:56px; background:#ccfbf1; border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 1rem; }
+        .icon-circle i { color:#0d9488; font-size:1.4rem; }
+        .icon-circle.gold { background:#fef3c7; } .icon-circle.gold i { color:#d97706; }
+        .stat-number { font-size:2rem; font-weight:800; color:#134e4a; line-height:1; }
+        .stat-label { font-size:0.75rem; color:#64748b; text-transform:uppercase; letter-spacing:0.05em; margin-top:4px; }
+        .btn-primary { background:#0d9488; color:#fff; padding:12px 28px; border-radius:6px; font-weight:600; display:inline-flex; align-items:center; gap:8px; transition:all .3s; }
+        .btn-primary:hover { background:#0f766e; transform:translateY(-2px); }
+        .btn-gold { background:#f59e0b; color:#0b1220; padding:12px 28px; border-radius:6px; font-weight:700; display:inline-flex; align-items:center; gap:8px; transition:all .3s; }
+        .btn-gold:hover { background:#d97706; color:#fff; transform:translateY(-2px); }
+        .nav-link.active { color:#0d9488; font-weight:600; }
+        .footer-bg { background:#0b1220; } .footer-link { color:#94a3b8; transition:color .3s; } .footer-link:hover { color:#fbbf24; }
+        .spec-table th { background:#0f766e; color:#fff; } .spec-table td, .spec-table th { padding:14px 18px; text-align:left; } .spec-table tr:nth-child(even) { background:#f8fafc; }
+        .img-frame { border-radius:16px; overflow:hidden; box-shadow:0 25px 50px rgba(0,0,0,0.18); border:1px solid #e2e8f0; }
+        .chip { display:inline-flex; align-items:center; gap:6px; background:#f0fdfa; border:1px solid #99f6e4; color:#0f766e; padding:6px 14px; border-radius:999px; font-size:.8rem; font-weight:600; }
+        .chip.gold { background:#fffbeb; border-color:#fcd34d; color:#d97706; }
+        .wheel-wrap { position:relative; width:560px; max-width:100%; height:470px; margin:0 auto; }
+        .wheel { position:absolute; left:110px; top:65px; width:340px; height:340px; border-radius:50%;
+            background: conic-gradient(#0d9488 0deg 51.4deg, #14b8a6 51.4deg 102.8deg, #f59e0b 102.8deg 154.2deg, #0f766e 154.2deg 205.6deg, #fbbf24 205.6deg 257deg, #134e4a 257deg 308.4deg, #d97706 308.4deg 360deg);
+            box-shadow: inset 0 0 0 8px #fff, 0 25px 50px rgba(13,148,136,0.3); }
+        .wheel-core { position:absolute; inset:95px; background: radial-gradient(circle at 35% 30%, #14b8a6, #0f766e 70%); border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; border:6px solid #fff; text-align:center; }
+        .wheel-core i { font-size:2rem; margin-bottom:4px; } .wheel-core span { font-size:.68rem; font-weight:800; letter-spacing:.05em; }
+        .wheel-label { position:absolute; transform:translate(-50%,-50%); background:#fff; border:1px solid #e2e8f0; box-shadow:0 6px 16px rgba(0,0,0,0.1); padding:6px 12px; border-radius:999px; font-size:.7rem; font-weight:700; color:#0f766e; white-space:nowrap; display:flex; align-items:center; gap:6px; }
+        .wheel-label i { color:#f59e0b; }
+        @media(max-width:640px){ .wheel-wrap{transform:scale(.62); transform-origin:top center; height:300px;} }
+        .proc-list { border-left:4px solid #0d9488; border-radius:0 16px 16px 0; background:#fff; box-shadow:0 10px 30px rgba(0,0,0,0.06); }
+        .proc-item { display:flex; gap:18px; padding:22px 26px; border-bottom:1px solid #f1f5f9; } .proc-item:last-child { border-bottom:none; }
+        .proc-num { font-size:1.4rem; font-weight:900; color:#0d9488; min-width:34px; }
+        .proc-badge { display:inline-block; margin-top:8px; background:#0d9488; color:#fff; font-size:.68rem; font-weight:700; padding:4px 12px; border-radius:999px; }
+        /* Site criteria table (Atirath operational standard) */
+        .criteria-card { background:#fff; border-radius:16px; border-left:6px solid #0d9488; box-shadow:0 20px 45px rgba(0,0,0,0.08); overflow:hidden; }
+        .criteria-table { width:100%; border-collapse:collapse; font-size:.9rem; }
+        .criteria-table thead th { background:#0f766e; color:#fff; padding:14px 20px; text-align:left; font-weight:700; }
+        .criteria-table tbody td { padding:16px 20px; border-bottom:1px solid #f1f5f9; vertical-align:top; }
+        .criteria-table tbody tr:last-child td { border-bottom:none; }
+        .criteria-table tbody tr:nth-child(even) { background:#f8fafc; }
+        .criteria-table .metric { font-weight:700; color:#0b1220; white-space:nowrap; }
+        .criteria-table .metric i { color:#0d9488; margin-right:8px; }
+        .criteria-table .standard { color:#475569; }
+        .criteria-table .standard i { color:#d97706; margin-right:8px; }
+        .action-bar { background:#0d9488; }
+        .action-pill { display:inline-flex; align-items:center; gap:8px; color:#fff; font-size:.82rem; font-weight:600; padding:8px 16px; border-radius:6px; transition:all .3s; } .action-pill:hover { background:#0f766e; }
+        .action-pill.solid { background:#0b1220; } .action-pill.solid:hover { background:#134e4a; }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Ticker (merged Atirath platform stats) -->
+    <div class="ticker-wrap"><div class="ticker">
+        <span class="ticker-item"><i class="fa-solid fa-industry"></i> Flagship 20 TPD CBG Plant</span>
+        <span class="ticker-item"><i class="fa-solid fa-map-location-dot"></i> Athmakur, Nalgonda, Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+        <span class="ticker-item"><i class="fa-solid fa-fire"></i> Automotive-Grade CH₄ ≥ 93%</span>
+        <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-users"></i> 15,000+ Rural Jobs Created</span>
+        <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-leaf"></i> Organic Bio-Fertilizer Co-Product</span>
+        <span class="ticker-item"><i class="fa-solid fa-industry"></i> Flagship 20 TPD CBG Plant</span>
+        <span class="ticker-item"><i class="fa-solid fa-map-location-dot"></i> Athmakur, Nalgonda, Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+        <span class="ticker-item"><i class="fa-solid fa-fire"></i> Automotive-Grade CH₄ ≥ 93%</span>
+        <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-users"></i> 15,000+ Rural Jobs Created</span>
+        <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-leaf"></i> Organic Bio-Fertilizer Co-Product</span>
+    </div></div>
+
+    <!-- Nav (Gallery link added) -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md border-b border-slate-100"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between h-20 items-center">
+        <div class="flex items-center gap-3"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-12 h-12 rounded-full object-contain ring-1 ring-brand-100"><div><h1 class="text-lg font-bold text-ink-900 leading-tight">MATHSYAGIRI</h1><p class="text-xs text-brand-600 font-medium tracking-wide">BIO ENERGY PVT LTD</p></div></div>
+        <div class="hidden lg:flex items-center space-x-8">
+            <a href="index.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Home</a>
+            <a href="about.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Profile</a>
+            <a href="solutions.html" class="nav-link active text-gray-700 hover:text-brand-600 transition text-sm font-medium">CBG Plant</a>
+            <a href="sustainability.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Careers</a>
+            <a href="gallery.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Gallery</a>
+            <a href="contact.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Contact</a>
+            <a href="contact.html" class="btn-gold text-sm">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <button id="menu-btn" class="lg:hidden text-gray-700"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div></div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t px-4 py-4 space-y-3">
+        <a href="index.html" class="block text-gray-700 font-medium">Home</a><a href="about.html" class="block text-gray-700 font-medium">Profile</a><a href="solutions.html" class="block text-brand-600 font-bold">CBG Plant</a><a href="sustainability.html" class="block text-gray-700 font-medium">Careers</a><a href="gallery.html" class="block text-gray-700 font-medium">Gallery</a><a href="contact.html" class="block text-gray-700 font-medium">Contact</a>
+    </div></nav>
+
+    <!-- Hero + Feedstock Wheel -->
+    <section class="py-16 bg-slate-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-8 md:p-12 grid lg:grid-cols-2 gap-12 items-center">
+        <div><h1 class="text-3xl md:text-4xl font-black text-ink-900 leading-tight mb-5">Telangana's Emerging Decentralized <span class="text-brand-600">Compressed Biogas</span> Platform</h1>
+            <p class="text-gray-600 leading-relaxed mb-4">Mathsyagiri Bio Energy is advancing the vision of <strong>Viksit Bharat</strong> by developing a scalable decentralized CBG network, beginning with a flagship <strong>20 TPD Compressed Biogas plant</strong> at Athmakur, Nalgonda — converting agricultural residue and organic waste into clean, renewable energy.</p>
+            <p class="text-gray-600 leading-relaxed mb-8">Through this integrated bioenergy ecosystem, the company promotes energy security, sustainable waste management, rural prosperity and environmental stewardship — backed by a platform targeting <strong>50 plants &amp; 1,000 TPD</strong> across AP &amp; Telangana.</p>
+            <a href="contact.html" class="btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="wheel-wrap"><div class="wheel"><div class="wheel-core"><i class="fa-solid fa-database"></i><span>CBG DIGESTER<br>20 TPD</span></div></div>
+            <span class="wheel-label" style="left:280px; top:40px;"><i class="fa-solid fa-wheat-awn"></i> Sugarcane Bagasse</span>
+            <span class="wheel-label" style="left:428px; top:111px;"><i class="fa-solid fa-seedling"></i> Napier Grass</span>
+            <span class="wheel-label" style="left:465px; top:272px;"><i class="fa-solid fa-trash-can"></i> Municipal Waste</span>
+            <span class="wheel-label" style="left:363px; top:401px;"><i class="fa-solid fa-tractor"></i> Agri Residue</span>
+            <span class="wheel-label" style="left:198px; top:401px;"><i class="fa-solid fa-cow"></i> Animal Waste</span>
+            <span class="wheel-label" style="left:95px; top:273px;"><i class="fa-solid fa-jar"></i> Press Mud</span>
+            <span class="wheel-label" style="left:131px; top:112px;"><i class="fa-solid fa-bottle-droplet"></i> Spent Wash</span>
+        </div>
+    </div></div></section>
+
+    <!-- Platform Scale Band (Atirath figures) -->
+    <section class="py-14 bg-white border-b border-slate-100"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-xs font-bold uppercase tracking-widest text-brand-600 mb-8">Platform-Wide Reach — India's Largest Decentralized CBG Network</p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div><div class="stat-number">50+</div><div class="stat-label">CBG Plants (Network)</div></div>
+            <div><div class="stat-number">1,000 TPD</div><div class="stat-label">Combined Capacity</div></div>
+            <div><div class="stat-number">2</div><div class="stat-label">States — AP &amp; Telangana</div></div>
+            <div><div class="stat-number">15,000+</div><div class="stat-label">Rural Livelihoods</div></div>
+        </div>
+    </div></section>
+
+    <!-- Project Overview + Layout -->
+    <section class="py-20 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-14"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Project Overview</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Understanding the scope and vision of the Mathsyagiri CBG platform</p></div>
+        <div class="grid lg:grid-cols-2 gap-12 items-center"><div class="text-gray-600 space-y-4 leading-relaxed"><p>The Mathsyagiri CBG project is structured as a <strong>decentralized plant</strong> with a processing capacity of <strong>20 Tons Per Day (TPD)</strong>, located in Nalgonda district, Telangana — with a phased roadmap to replicate the model across districts.</p><p>The decentralized architecture enables efficient feedstock collection, reduced transport costs, stronger local participation and scalable expansion.</p><div class="flex flex-wrap gap-3 pt-2"><span class="chip"><i class="fa-solid fa-location-dot"></i> Athmakur, Nalgonda</span><span class="chip gold"><i class="fa-solid fa-industry"></i> 20 TPD Flagship</span><span class="chip"><i class="fa-solid fa-handshake"></i> MoU-Aligned States</span></div></div>
+        <div class="img-frame bg-slate-50 p-4"><svg viewBox="0 0 800 520" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mathsyagiri CBG Plant Layout"><rect x="10" y="10" width="780" height="500" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><rect x="10" y="10" width="780" height="42" rx="14" fill="#0f766e"/><text x="400" y="37" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" font-family="Arial">MATHSYAGIRI BIO ENERGY — CBG PLANT LAYOUT (20 TPD)</text><line x1="400" y1="52" x2="400" y2="500" stroke="#e2e8f0" stroke-width="14"/><line x1="40" y1="390" x2="760" y2="390" stroke="#e2e8f0" stroke-width="12"/><circle cx="140" cy="150" r="52" fill="#14b8a6" stroke="#0f766e" stroke-width="4"/><circle cx="260" cy="150" r="52" fill="#14b8a6" stroke="#0f766e" stroke-width="4"/><circle cx="200" cy="255" r="52" fill="#0d9488" stroke="#0f766e" stroke-width="4"/><text x="200" y="120" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="700" font-family="Arial">Anaerobic Digesters</text><circle cx="200" cy="255" r="20" fill="#fbbf24" stroke="#d97706" stroke-width="3"/><text x="200" y="330" text-anchor="middle" fill="#d97706" font-size="11" font-weight="700" font-family="Arial">Gas Holder</text><rect x="45" y="410" width="300" height="70" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="195" y="440" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="700" font-family="Arial">Feedstock Storage &amp;</text><text x="195" y="458" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="700" font-family="Arial">Pre-Treatment Yard</text><rect x="430" y="80" width="160" height="85" rx="8" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/><text x="510" y="115" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="700" font-family="Arial">Upgradation</text><text x="510" y="133" text-anchor="middle" fill="#64748b" font-size="10" font-family="Arial">Water Scrub + PSA</text><rect x="430" y="185" width="160" height="80" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="510" y="220" text-anchor="middle" fill="#d97706" font-size="12" font-weight="700" font-family="Arial">Compression</text><text x="510" y="238" text-anchor="middle" fill="#92400e" font-size="10" font-family="Arial">200–250 bar</text><rect x="430" y="285" width="160" height="80" rx="8" fill="#f59e0b" stroke="#d97706" stroke-width="2"/><text x="510" y="320" text-anchor="middle" fill="#fff" font-size="12" font-weight="800" font-family="Arial">Bio-CNG Cascades</text><text x="510" y="338" text-anchor="middle" fill="#fffbeb" font-size="10" font-family="Arial">Bottling &amp; Dispatch</text><rect x="620" y="80" width="150" height="85" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="695" y="118" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="700" font-family="Arial">Effluent</text><text x="695" y="136" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="700" font-family="Arial">Treatment (ETP)</text><rect x="620" y="185" width="150" height="80" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="695" y="220" text-anchor="middle" fill="#d97706" font-size="12" font-weight="700" font-family="Arial">Bio-Manure</text><text x="695" y="238" text-anchor="middle" fill="#92400e" font-size="10" font-family="Arial">Drying &amp; Packing</text><rect x="620" y="285" width="150" height="80" rx="8" fill="#0b1220" stroke="#134e4a" stroke-width="2"/><text x="695" y="320" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Arial">Admin Block</text><text x="695" y="338" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Arial">&amp; Quality Lab</text><rect x="330" y="440" width="140" height="45" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/><text x="400" y="468" text-anchor="middle" fill="#334155" font-size="11" font-weight="700" font-family="Arial">Weighbridge / Entry</text><line x1="260" y1="150" x2="430" y2="122" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/><line x1="510" y1="165" x2="510" y2="185" stroke="#f59e0b" stroke-width="3"/><line x1="510" y1="265" x2="510" y2="285" stroke="#f59e0b" stroke-width="3"/></svg><div class="flex flex-wrap gap-2 justify-center py-3 text-xs font-semibold"><span class="px-3 py-1 rounded-full bg-brand-100 text-brand-700">● Digestion</span><span class="px-3 py-1 rounded-full bg-amber-100 text-gold-600">● Gas Upgradation &amp; Compression</span><span class="px-3 py-1 rounded-full bg-slate-200 text-slate-700">● Utilities &amp; Admin</span></div></div></div>
+    </div></section>
+
+    <!-- Project Snapshot -->
+    <section class="py-20 bg-slate-50"><div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Project Snapshot</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Key project parameters and specifications</p></div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100"><table class="spec-table w-full text-sm"><thead><tr><th><i class="fa-solid fa-gear mr-2"></i>Parameter</th><th><i class="fa-solid fa-circle-info mr-2"></i>Details</th></tr></thead><tbody class="text-gray-700">
+            <tr><td class="font-semibold"><i class="fa-solid fa-weight-hanging text-brand-600 mr-2"></i>Total Capacity</td><td><i class="fa-solid fa-fire text-gold-600 mr-2"></i>20 TPD (Tons Per Day) — Flagship Plant</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-table-cells text-brand-600 mr-2"></i>Plant Configuration</td><td><i class="fa-solid fa-industry text-gold-600 mr-2"></i>1 × 20 TPD (phased multi-site expansion)</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-location-dot text-brand-600 mr-2"></i>Target Location</td><td><i class="fa-solid fa-flag text-gold-600 mr-2"></i>Athmakur, Nalgonda — Telangana</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-chart-line text-brand-600 mr-2"></i>Development Status</td><td><i class="fa-solid fa-rocket text-gold-600 mr-2"></i>Advanced Planning &amp; DPR Stage</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-landmark text-brand-600 mr-2"></i>Government Support</td><td><i class="fa-solid fa-file-signature text-gold-600 mr-2"></i>SATAT / MNRE Aligned · MoUs with AP &amp; Telangana</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-seedling text-brand-600 mr-2"></i>Feedstock</td><td><i class="fa-solid fa-tractor text-gold-600 mr-2"></i>Napier Grass, Agricultural Residue, Dung &amp; Organic Waste</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-gas-pump text-brand-600 mr-2"></i>Output Product</td><td><i class="fa-solid fa-fire-flame-curved text-gold-600 mr-2"></i>Compressed Biogas (CBG)</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-leaf text-brand-600 mr-2"></i>Co-Products</td><td><i class="fa-solid fa-seedling text-gold-600 mr-2"></i>Organic Bio-Fertilizer + Carbon Credits</td></tr>
+            <tr><td class="font-semibold"><i class="fa-solid fa-network-wired text-brand-600 mr-2"></i>Model</td><td><i class="fa-solid fa-diagram-project text-gold-600 mr-2"></i>Decentralized Infrastructure Network</td></tr>
+        </tbody></table></div>
+    </div></section>
+
+    <!-- Development Status -->
+    <section class="py-20 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Development Status</h2><div class="section-divider mt-4"></div><p class="text-gray-600">The project is currently in an advanced stage of development</p></div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="value-card bg-white rounded-xl p-8"><h3 class="font-bold text-brand-700 mb-3"><i class="fa-solid fa-landmark mr-2"></i>Government Engagement</h3><p class="text-gray-600 text-sm leading-relaxed">Alignment with SATAT and MNRE guidelines is underway, with MoUs and engagement toward the Governments of Telangana &amp; Andhra Pradesh and OMCs to facilitate CBG offtake.</p></div>
+            <div class="value-card bg-white rounded-xl p-8"><h3 class="font-bold text-brand-700 mb-3"><i class="fa-solid fa-map-location-dot mr-2"></i>Land Acquisition</h3><p class="text-gray-600 text-sm leading-relaxed">Candidate parcels for the Phase-1 20 TPD facility near Athmakur are under technical and title evaluation.</p></div>
+            <div class="value-card bg-white rounded-xl p-8"><h3 class="font-bold text-brand-700 mb-3"><i class="fa-solid fa-clipboard-check mr-2"></i>Project Readiness</h3><p class="text-gray-600 text-sm leading-relaxed">Technical assessments, DPR preparation and deployment planning are progressing to support construction and commissioning.</p></div>
+        </div>
+    </div></section>
+
+    <!-- Site Selection Criteria (Atirath operational standard) -->
+    <section class="py-20 bg-slate-50"><div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Site Selection Criteria</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Operational requirement standards for every plant location across the decentralized CBG network</p></div>
+        <div class="criteria-card"><table class="criteria-table">
+            <thead><tr><th><i class="fa-solid fa-gear mr-2"></i>Parameter Metric</th><th><i class="fa-solid fa-circle-check mr-2"></i>Operational Requirement Standard</th></tr></thead>
+            <tbody>
+                <tr><td class="metric"><i class="fa-solid fa-up-down-left-right"></i>Required Area Size</td><td class="standard"><i class="fa-solid fa-ruler-combined"></i>5 to 12 contiguous acres with absolute, unencumbered clear title deeds.</td></tr>
+                <tr><td class="metric"><i class="fa-solid fa-sliders"></i>Zoning &amp; Land Class</td><td class="standard"><i class="fa-solid fa-chart-column"></i>Industrial use, commercial designation, or verified convertible non-agricultural status.</td></tr>
+                <tr><td class="metric"><i class="fa-solid fa-road"></i>Logistics Infrastructure</td><td class="standard"><i class="fa-solid fa-truck"></i>Direct fronting onto 12-meter commercial transport-grade heavy access roads.</td></tr>
+                <tr><td class="metric"><i class="fa-solid fa-bullseye"></i>Feedstock Catchment</td><td class="standard"><i class="fa-solid fa-tractor"></i>Reliable Napier grass, agri-residue &amp; organic waste availability within a 25–30 km radius.</td></tr>
+            </tbody>
+        </table></div>
+        <div class="text-center mt-10"><a href="contact.html" class="btn-primary text-lg !rounded-full">Explore Opportunities <i class="fa-solid fa-arrow-right"></i></a></div>
+    </div></section>
+
+    <!-- Feedstock Supply Strategy -->
+    <section class="py-20 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Feedstock Supply Strategy</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Ensuring reliable and sustainable biomass availability</p></div>
+        <div class="grid lg:grid-cols-2 gap-12 items-center"><div class="text-gray-600 space-y-4 leading-relaxed"><p>A reliable, long-term feedstock supply chain is central to success. Mathsyagiri is developing sourcing partnerships with <strong>farmers, FPOs, dairy clusters, biomass aggregators, cooperatives and organic waste generators</strong> within a 25–30 km catchment.</p><p>Formal agreements secure <strong>Napier grass, agricultural residue, stubble, cattle dung and organic waste</strong> for continuous operations — generating income for rural farmers while eliminating stubble burning.</p><div class="flex flex-wrap gap-2 pt-2"><span class="chip"><i class="fa-solid fa-user-group"></i> FPOs &amp; Co-ops</span><span class="chip gold"><i class="fa-solid fa-truck"></i> Aggregators</span><span class="chip"><i class="fa-solid fa-droplet"></i> Dairy Clusters</span><span class="chip gold"><i class="fa-solid fa-seedling"></i> Napier Grass Farming</span></div></div><div class="img-frame"><img src="assets/images/hero-bg.jpg" alt="Feedstock catchment & plant site, Nalgonda" class="w-full h-80 object-cover"></div></div>
+    </div></section>
+
+    <!-- Processing Sequence -->
+    <section class="py-20 bg-slate-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Industrial Processing Sequence</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Advanced engineering processes optimized for maximum thermal yield stability</p></div>
+        <div class="proc-list">
+            <div class="proc-item"><div class="proc-num">1.</div><div><h3 class="font-bold text-ink-900">Sizing &amp; Homogenization</h3><p class="text-gray-600 text-sm mt-1 leading-relaxed">Raw biomass undergoes mechanical processing and biological pre-treatment to cleave lignocellulosic bonds for high-yield digestion.</p></div></div>
+            <div class="proc-item"><div class="proc-num">2.</div><div><h3 class="font-bold text-ink-900">Anaerobic Digestion</h3><p class="text-gray-600 text-sm mt-1 leading-relaxed">Homogenized material enters continuous multi-stage stirred-tank reactors under regulated thermal and biological parameters.</p></div></div>
+            <div class="proc-item"><div class="proc-num">3.</div><div><h3 class="font-bold text-ink-900">Membrane Separation</h3><p class="text-gray-600 text-sm mt-1 leading-relaxed">Biogas is purified via selective membrane filters to isolate automotive-grade methane (≥93% CH₄), matching IS 16097:2016.</p><span class="proc-badge">Automotive-Grade CH₄ ≥ 93%</span></div></div>
+            <div class="proc-item"><div class="proc-num">4.</div><div><h3 class="font-bold text-ink-900">Compression &amp; Bottling</h3><p class="text-gray-600 text-sm mt-1 leading-relaxed">Upgraded CBG is compressed to 200–250 bar and filled into cascades and cylinders for dispatch.</p></div></div>
+            <div class="proc-item"><div class="proc-num">5.</div><div><h3 class="font-bold text-ink-900">Bio-Manure Recovery</h3><p class="text-gray-600 text-sm mt-1 leading-relaxed">Digested slurry is dewatered, dried and packed into nutrient-rich organic fertilizer, closing the loop for local agriculture.</p></div></div>
+        </div>
+    </div></section>
+
+    <!-- Sticky Action Bar -->
+    <div class="action-bar sticky top-20 z-40 shadow-lg"><div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3"><div class="flex flex-wrap items-center gap-2"><a href="contact.html" class="action-pill"><i class="fa-solid fa-file-lines"></i> Plant Inquiry</a><a href="contact.html" class="action-pill"><i class="fa-solid fa-handshake"></i> Partnership</a><a href="contact.html" class="action-pill solid">Get In Touch <i class="fa-solid fa-angles-right"></i></a><a href="sustainability.html" class="action-pill solid">Apply Now <i class="fa-solid fa-angles-right"></i></a></div><div class="flex gap-2"><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-facebook-f text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-twitter text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-instagram text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-linkedin-in text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-youtube text-white text-sm"></i></a></div></div></div>
+
+    <!-- Impact -->
+    <section class="py-20 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Community &amp; Environmental Impact</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Creating sustainable value for communities and the environment</p></div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="value-card bg-white rounded-xl p-7 text-center"><div class="icon-circle"><i class="fa-solid fa-fire-extinguisher"></i></div><h3 class="font-bold text-brand-700 mb-2 text-sm">Reduction in Crop Burning</h3><p class="text-gray-600 text-xs leading-relaxed">An economic alternative to burning crop residue, reducing pollution and GHG emissions.</p></div>
+            <div class="value-card bg-white rounded-xl p-7 text-center"><div class="icon-circle gold"><i class="fa-solid fa-people-group"></i></div><h3 class="font-bold text-brand-700 mb-2 text-sm">Rural Employment</h3><p class="text-gray-600 text-xs leading-relaxed">Contributes to 15,000+ rural livelihoods across the platform — collection, transport, processing &amp; logistics.</p></div>
+            <div class="value-card bg-white rounded-xl p-7 text-center"><div class="icon-circle"><i class="fa-solid fa-bolt"></i></div><h3 class="font-bold text-brand-700 mb-2 text-sm">Renewable Fuel Production</h3><p class="text-gray-600 text-xs leading-relaxed">High-purity CBG as a clean substitute for fossil fuels — aligned with the Viksit Bharat vision.</p></div>
+            <div class="value-card bg-white rounded-xl p-7 text-center"><div class="icon-circle gold"><i class="fa-solid fa-seedling"></i></div><h3 class="font-bold text-brand-700 mb-2 text-sm">Organic Fertilizer Output</h3><p class="text-gray-600 text-xs leading-relaxed">Nutrient-rich organic bio-fertilizer supporting sustainable agriculture and soil health.</p></div>
+        </div>
+    </div></section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-gradient-to-r from-brand-700 to-ink-900"><div class="max-w-4xl mx-auto px-4 text-center text-white"><h2 class="text-2xl md:text-3xl font-bold mb-4">Want to Set Up a CBG Plant Like Ours?</h2><p class="text-slate-200 mb-8">Explore franchise, feedstock supply and partnership opportunities with the Mathsyagiri 20 TPD model — backed by a 50-plant, 1,000 TPD decentralized platform.</p><a href="contact.html" class="btn-gold text-lg">Explore Opportunities <i class="fa-solid fa-arrow-right"></i></a></div></section>
+
+    <!-- Footer -->
+    <footer class="footer-bg text-white pt-16 pb-8"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"><div><div class="flex items-center gap-3 mb-4"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-11 h-11 rounded-full object-contain bg-white p-1"><div><h4 class="font-bold text-white">MATHSYAGIRI</h4><p class="text-xs text-slate-400">BIO ENERGY PVT LTD</p></div></div><p class="text-slate-400 text-sm leading-relaxed mb-4">A clean fuel energy company committed to redefining the manufacturing &amp; distribution of alternative future energy.</p><div class="flex gap-3"><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-facebook-f text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-twitter text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-instagram text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-linkedin-in text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-youtube text-sm"></i></a></div></div><div><h4 class="font-bold text-white mb-4">Quick Links</h4><ul class="space-y-2 text-sm"><li><a href="solutions.html" class="footer-link">CBG Manufacturing Plant</a></li><li><a href="about.html" class="footer-link">Profile</a></li><li><a href="solutions.html" class="footer-link">Napier Grass</a></li><li><a href="sustainability.html" class="footer-link">Viksit Bharat Scheme</a></li></ul></div><div><h4 class="font-bold text-white mb-4">Company</h4><ul class="space-y-2 text-sm"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="about.html" class="footer-link">Leadership</a></li><li><a href="sustainability.html" class="footer-link">Careers</a></li><li><a href="contact.html" class="footer-link">Contact Us</a></li></ul></div><div><h4 class="font-bold text-white mb-4">Legal</h4><ul class="space-y-2 text-sm"><li><a href="#" class="footer-link">Privacy Policy</a></li><li><a href="#" class="footer-link">Terms of Service</a></li><li><a href="#" class="footer-link">CSR Policy</a></li><li><a href="#" class="footer-link">Partnership Policy</a></li></ul></div></div><div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"><p class="text-slate-400 text-sm">&copy; 2026 Mathsyagiri Bio Energy Private Limited. All rights reserved.</p><p class="text-slate-400 text-sm">Made with <i class="fa-solid fa-heart text-gold-500"></i> for a greener India</p></div><div class="mt-8 pt-6 border-t border-white/10 text-center"><p class="text-slate-500 text-xs">CIN: U35201TS2026PTC220110 | PAN: AAVCM2686A | TAN: HYDM34086D | Registered Office: H NO:- 4-84, PEESARI VARI GUDAM, Athmakur, Nalgonda, Telangana - 508111</p></div></div></footer>
+
+    <a href="https://wa.me/919876543210" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-brand-600 rounded-full flex items-center justify-center shadow-lg hover:bg-brand-700 transition z-50"><i class="fa-brands fa-whatsapp text-white text-2xl"></i></a>
+    <button id="scroll-top" class="fixed bottom-6 left-6 w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center shadow-lg hover:bg-gold-600 transition z-50 hidden"><i class="fa-solid fa-arrow-up text-ink-900"></i></button>
+    <script src="js/script.js"></script>
+    <script>
+        const s=document.getElementById('scroll-top');
+        window.addEventListener('scroll',()=>{s.classList.toggle('hidden',window.scrollY<=300)});
+        s.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+        const menuBtn=document.getElementById('menu-btn'), mobileMenu=document.getElementById('mobile-menu');
+        if(menuBtn&&mobileMenu){menuBtn.addEventListener('click',()=>mobileMenu.classList.toggle('hidden'));}
+    </script>
+</body>
+</html>

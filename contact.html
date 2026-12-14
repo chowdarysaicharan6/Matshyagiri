@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Mathsyagiri Bio Energy</title>
+    <meta name="description" content="Contact Mathsyagiri Bio Energy Pvt Ltd. Registered office Athmakur, Nalgonda, Telangana. CBG plant inquiries, feedstock supply, partnerships & careers. Part of a 50-plant, 1,000 TPD decentralized CBG platform.">
+    <link rel="icon" type="image/jpeg" href="assets/images/Matshyagiri%20logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: {
+            'brand-50':'#f0fdfa','brand-100':'#ccfbf1','brand-200':'#99f6e4','brand-500':'#14b8a6',
+            'brand-600':'#0d9488','brand-700':'#0f766e','brand-900':'#134e4a',
+            'gold-300':'#fcd34d','gold-400':'#fbbf24','gold-500':'#f59e0b','gold-600':'#d97706',
+            'ink-800':'#111c2e','ink-900':'#0b1220' }}}}
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .ticker-wrap { width:100%; overflow:hidden; background:#0b1220; padding:8px 0; }
+        .ticker { display:inline-block; white-space:nowrap; animation:ticker 35s linear infinite; }
+        .ticker-item { display:inline-block; padding:0 2rem; color:#e2e8f0; font-size:0.85rem; font-weight:500; }
+        .ticker-item i { color:#f59e0b; margin-right:6px; }
+        @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
+        .page-hero { background: linear-gradient(135deg, rgba(11,18,32,0.95) 0%, rgba(15,118,110,0.88) 100%), url('assets/images/hero-bg.jpg') center/cover no-repeat; }
+        .section-divider { width:60px; height:4px; background:#f59e0b; margin:0 auto 1.5rem; border-radius:2px; }
+        .value-card { transition:all .3s ease; border:1px solid #e2e8f0; }
+        .value-card:hover { transform:translateY(-5px); box-shadow:0 20px 40px rgba(13,148,136,0.18); border-color:#0d9488; }
+        .icon-circle { width:56px; height:56px; background:#ccfbf1; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+        .icon-circle i { color:#0d9488; font-size:1.4rem; }
+        .icon-circle.gold { background:#fef3c7; } .icon-circle.gold i { color:#d97706; }
+        .btn-primary { background:#0d9488; color:#fff; padding:12px 28px; border-radius:6px; font-weight:600; display:inline-flex; align-items:center; gap:8px; transition:all .3s; }
+        .btn-primary:hover { background:#0f766e; transform:translateY(-2px); }
+        .btn-gold { background:#f59e0b; color:#0b1220; padding:12px 28px; border-radius:6px; font-weight:700; display:inline-flex; align-items:center; gap:8px; transition:all .3s; }
+        .btn-gold:hover { background:#d97706; color:#fff; transform:translateY(-2px); }
+        .nav-link.active { color:#0d9488; font-weight:600; }
+        .footer-bg { background:#0b1220; } .footer-link { color:#94a3b8; transition:color .3s; } .footer-link:hover { color:#fbbf24; }
+        .field { width:100%; padding:12px 16px; border:1px solid #d1d5db; border-radius:8px; outline:none; transition:all .2s; background:#fff; }
+        .field:focus { border-color:#0d9488; box-shadow:0 0 0 3px rgba(13,148,136,0.15); }
+        .contact-row { display:flex; align-items:flex-start; gap:12px; font-size:.9rem; color:#475569; }
+        .contact-row i { color:#0d9488; margin-top:3px; width:18px; text-align:center; }
+        .contact-row a { color:#0f766e; font-weight:600; } .contact-row a:hover { color:#d97706; }
+
+        .map-panel { position:relative; border-radius:20px; overflow:hidden; border:1px solid #e2e8f0; box-shadow:0 25px 50px rgba(0,0,0,0.12); min-height:440px; background:#eef2f6; }
+        .map-panel iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+        .map-overlay { position:absolute; top:16px; left:16px; z-index:5; background:#fff; border-radius:14px; padding:18px 20px; box-shadow:0 12px 30px rgba(0,0,0,0.18); max-width:340px; }
+        .map-overlay h4 { font-weight:800; color:#0b1220; font-size:1rem; margin-bottom:4px; }
+        .map-overlay .addr { font-size:.78rem; color:#64748b; line-height:1.5; margin-bottom:8px; }
+        .map-rating { display:flex; align-items:center; gap:6px; font-size:.8rem; font-weight:700; color:#0b1220; margin-bottom:12px; }
+        .map-rating .star { color:#f59e0b; }
+        .map-rating .count { color:#64748b; font-weight:600; }
+        .map-rating .info { color:#94a3b8; font-weight:400; margin-left:2px; }
+        .map-btns { display:flex; gap:8px; align-items:stretch; }
+        .map-btn { display:inline-flex; align-items:center; gap:7px; font-size:.8rem; font-weight:700; padding:9px 16px; border-radius:8px; transition:all .25s; }
+        .map-btn.solid { background:#0d9488; color:#fff; } .map-btn.solid:hover { background:#0f766e; }
+        .map-btn.icon { background:#fff; color:#0d9488; border:1px solid #e2e8f0; padding:9px 12px; box-shadow:0 4px 10px rgba(0,0,0,0.08); } .map-btn.icon:hover { background:#f0fdfa; border-color:#0d9488; }
+
+        .form-success { display:none; align-items:center; gap:10px; background:#ccfbf1; border:1px solid #99f6e4; color:#0f766e; font-weight:600; font-size:.9rem; padding:14px 18px; border-radius:10px; margin-bottom:18px; }
+        .form-success.show { display:flex; animation:fadeUp .35s ease; }
+        @keyframes fadeUp { from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);} }
+
+        .action-bar { background:#0d9488; }
+        .action-pill { display:inline-flex; align-items:center; gap:8px; color:#fff; font-size:.82rem; font-weight:600; padding:8px 16px; border-radius:6px; transition:all .3s; } .action-pill:hover { background:#0f766e; }
+        .action-pill.solid { background:#0b1220; } .action-pill.solid:hover { background:#134e4a; }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Ticker -->
+    <div class="ticker-wrap"><div class="ticker">
+        <span class="ticker-item"><i class="fa-solid fa-phone"></i> We'd love to hear from you</span>
+        <span class="ticker-item"><i class="fa-solid fa-location-dot"></i> Athmakur, Nalgonda, Telangana - 508111</span>
+        <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-users"></i> 15000+ Rural Jobs Created</span>
+        <span class="ticker-item"><i class="fa-solid fa-recycle"></i> Agri-Residue to Clean Fuel</span>
+        <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+        <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-leaf"></i> CIN: U35201TS2026PTC220110</span>
+        <span class="ticker-item"><i class="fa-solid fa-phone"></i> We'd love to hear from you</span>
+        <span class="ticker-item"><i class="fa-solid fa-location-dot"></i> Athmakur, Nalgonda, Telangana - 508111</span>
+        <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-users"></i> 15000+ Rural Jobs Created</span>
+        <span class="ticker-item"><i class="fa-solid fa-recycle"></i> Agri-Residue to Clean Fuel</span>
+        <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+        <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-leaf"></i> CIN: U35201TS2026PTC220110</span>
+    </div></div>
+
+    <!-- Nav -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md border-b border-slate-100"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between h-20 items-center">
+        <div class="flex items-center gap-3"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-12 h-12 rounded-full object-contain ring-1 ring-brand-100"><div><h1 class="text-lg font-bold text-ink-900 leading-tight">MATHSYAGIRI</h1><p class="text-xs text-brand-600 font-medium tracking-wide">BIO ENERGY PVT LTD</p></div></div>
+        <div class="hidden lg:flex items-center space-x-8">
+            <a href="index.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Home</a>
+            <a href="about.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Profile</a>
+            <a href="solutions.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">CBG Plant</a>
+            <a href="sustainability.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Careers</a>
+            <a href="gallery.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Gallery</a>
+            <a href="contact.html" class="nav-link active text-gray-700 hover:text-brand-600 transition text-sm font-medium border-b-2 border-brand-600 pb-1">Contact</a>
+            <a href="#message" class="btn-gold text-sm">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <button id="menu-btn" class="lg:hidden text-gray-700"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div></div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t px-4 py-4 space-y-3"><a href="index.html" class="block text-gray-700 font-medium">Home</a><a href="about.html" class="block text-gray-700 font-medium">Profile</a><a href="solutions.html" class="block text-gray-700 font-medium">CBG Plant</a><a href="sustainability.html" class="block text-gray-700 font-medium">Careers</a><a href="gallery.html" class="block text-gray-700 font-medium">Gallery</a><a href="contact.html" class="block text-brand-600 font-bold">Contact</a></div></nav>
+
+    <!-- Hero -->
+    <section class="page-hero py-20"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+        <nav class="text-sm text-slate-300 mb-4"><a href="index.html" class="hover:text-gold-400 transition">Home</a><span class="mx-2">/</span><span class="text-gold-400 font-medium">Contact</span></nav>
+        <h1 class="text-4xl md:text-5xl font-black mb-4">Get In <span class="text-gold-400">Touch</span></h1>
+        <div class="w-16 h-1 bg-gold-400 mx-auto mb-5 rounded-full"></div>
+        <p class="text-slate-200 max-w-2xl mx-auto text-lg">Have questions about our 20 TPD CBG plant, feedstock supply, partnerships or careers? Reach out to us.</p>
+    </div></section>
+
+    <!-- Visit Our Office -->
+    <section class="py-20 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold text-ink-900">Visit Our Office</h2><div class="section-divider mt-4"></div><p class="text-gray-600">Our registered &amp; corporate headquarters in Telangana</p></div>
+        <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+            <!-- Left: info cards -->
+            <div class="space-y-6">
+                <div class="value-card bg-white rounded-2xl p-8">
+                    <div class="icon-circle mb-5"><i class="fa-solid fa-building"></i></div>
+                    <h3 class="text-xl font-bold text-brand-700 mb-3">Registered &amp; Corporate Office</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-5">H No:- 4-84, Peesari Vari Gudam,<br>Athmakur (M), Nalgonda District,<br>Telangana - 508111, India</p>
+                    <div class="space-y-3">
+                        <div class="contact-row"><i class="fa-solid fa-phone"></i><a href="tel:+919247582806">+91 9247582806</a></div>
+                        <div class="contact-row"><i class="fa-solid fa-envelope"></i><a href="mailto:info@mathsyagiribioenergy.com">info@mathsyagiribioenergy.com</a></div>
+                        <div class="contact-row"><i class="fa-solid fa-briefcase"></i><a href="mailto:careers@mathsyagiribioenergy.com">careers@mathsyagiribioenergy.com</a></div>
+                        <div class="contact-row"><i class="fa-solid fa-clock"></i><span>Mon–Sat: 9:30 AM – 6:30 PM IST</span></div>
+                    </div>
+                </div>
+                <div class="value-card bg-white rounded-2xl p-8">
+                    <div class="icon-circle gold mb-5"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3 class="text-xl font-bold text-brand-700 mb-3">Corporate &amp; Statutory Details</h3>
+                    <div class="space-y-2 text-sm text-gray-600 leading-relaxed">
+                        <p><i class="fa-solid fa-hashtag text-gold-600 mr-2"></i>CIN: U35201TS2026PTC220110</p>
+                        <p><i class="fa-solid fa-id-card text-gold-600 mr-2"></i>PAN: AAVCM2686A &nbsp;|&nbsp; TAN: HYDM34086D</p>
+                        <p><i class="fa-solid fa-calendar-check text-gold-600 mr-2"></i>Incorporated: 27 July 2026</p>
+                        <p><i class="fa-solid fa-industry text-gold-600 mr-2"></i>Flagship: 20 TPD CBG Plant, Nalgonda</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Right: map -->
+            <div class="map-panel">
+                <iframe title="Mathsyagiri Office Location" src="https://www.google.com/maps?q=Athmakur,Nalgonda,Telangana,508111&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="map-overlay">
+                    <h4>Mathsyagiri Bio Energy Pvt Ltd</h4>
+                    <p class="addr">H No:- 4-84, Peesari Vari Gudam, Athmakur, Nalgonda, Telangana - 508111</p>
+                    <div class="map-rating"><span>4.9</span><i class="fa-solid fa-star star"></i><span class="count">(9)</span><i class="fa-solid fa-circle-info info"></i></div>
+                    <div class="map-btns">
+                        <a class="map-btn solid" href="https://www.google.com/maps/search/?api=1&query=Athmakur,Nalgonda,Telangana,508111" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Maps</a>
+                        <a class="map-btn icon" href="https://www.google.com/maps/dir/?api=1&destination=Athmakur,Nalgonda,Telangana,508111" target="_blank" rel="noopener" aria-label="Get directions"><i class="fa-solid fa-diamond-turn-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div></section>
+
+    <!-- Send Us a Message -->
+    <section id="message" class="py-20 bg-slate-50 scroll-mt-28"><div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl p-8 md:p-12 border border-slate-100 shadow-xl">
+            <h3 class="text-2xl font-bold text-ink-900 text-center mb-2">Send Us a Message</h3>
+            <p class="text-gray-500 text-sm text-center mb-8">We typically respond within 1–2 business days.</p>
+            <div class="form-success" id="form-success"><i class="fa-solid fa-circle-check text-lg"></i> Thank you! Your message has been received. We'll get back to you shortly.</div>
+            <form id="contact-form" class="space-y-5">
+                <div class="grid md:grid-cols-2 gap-5">
+                    <div><label class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label><input type="text" name="name" required class="field" placeholder="Your Name"></div>
+                    <div><label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label><input type="email" name="email" required class="field" placeholder="your@email.com"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-5">
+                    <div><label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label><input type="tel" name="phone" class="field" placeholder="+91 XXXXX XXXXX"></div>
+                    <div><label class="block text-sm font-medium text-gray-700 mb-2">Subject *</label><select name="inquiry" required class="field"><option value="">Select Subject</option><option>Plant / CBG Inquiry</option><option>Partnership</option><option>CBG Supply</option><option>Feedstock / Napier Grass Supply</option><option>Investor Relations</option><option>Careers / Application</option></select></div>
+                </div>
+                <div><label class="block text-sm font-medium text-gray-700 mb-2">Message *</label><textarea name="message" rows="5" required class="field" placeholder="How can we help you?"></textarea></div>
+                <button type="submit" class="w-full btn-primary justify-center text-lg py-4"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+            </form>
+        </div>
+    </div></section>
+
+    <!-- CTA action bar -->
+    <div class="action-bar"><div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3"><div class="flex flex-wrap items-center gap-2"><a href="solutions.html" class="action-pill"><i class="fa-solid fa-file-lines"></i> Plant Inquiry</a><a href="#message" class="action-pill"><i class="fa-solid fa-handshake"></i> Partnership</a><a href="#message" class="action-pill solid">Get In Touch <i class="fa-solid fa-angles-right"></i></a><a href="sustainability.html" class="action-pill solid">Apply Now <i class="fa-solid fa-angles-right"></i></a></div><div class="flex gap-2"><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-facebook-f text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-twitter text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-instagram text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-linkedin-in text-white text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-youtube text-white text-sm"></i></a></div></div></div>
+
+    <!-- Footer -->
+    <footer class="footer-bg text-white pt-16 pb-8"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"><div><div class="flex items-center gap-3 mb-4"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-11 h-11 rounded-full object-contain bg-white p-1"><div><h4 class="font-bold text-white">MATHSYAGIRI</h4><p class="text-xs text-slate-400">BIO ENERGY PVT LTD</p></div></div><p class="text-slate-400 text-sm leading-relaxed mb-4">A clean fuel energy company committed to redefining the manufacturing &amp; distribution of alternative future energy.</p><div class="flex gap-3"><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-facebook-f text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-twitter text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-instagram text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-linkedin-in text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-youtube text-sm"></i></a></div></div><div><h4 class="font-bold text-white mb-4">Quick Links</h4><ul class="space-y-2 text-sm"><li><a href="solutions.html" class="footer-link">CBG Manufacturing Plant</a></li><li><a href="about.html" class="footer-link">Profile</a></li><li><a href="solutions.html" class="footer-link">Napier Grass</a></li><li><a href="sustainability.html" class="footer-link">Viksit Bharat Scheme</a></li></ul></div><div><h4 class="font-bold text-white mb-4">Company</h4><ul class="space-y-2 text-sm"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="about.html" class="footer-link">Leadership</a></li><li><a href="sustainability.html" class="footer-link">Careers</a></li><li><a href="contact.html" class="footer-link">Contact Us</a></li></ul></div><div><h4 class="font-bold text-white mb-4">Legal</h4><ul class="space-y-2 text-sm"><li><a href="#" class="footer-link">Privacy Policy</a></li><li><a href="#" class="footer-link">Terms of Service</a></li><li><a href="#" class="footer-link">CSR Policy</a></li><li><a href="#" class="footer-link">Partnership Policy</a></li></ul></div></div><div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"><p class="text-slate-400 text-sm">&copy; 2026 Mathsyagiri Bio Energy Private Limited. All rights reserved.</p><p class="text-slate-400 text-sm">Made with <i class="fa-solid fa-heart text-gold-500"></i> for a greener India</p></div><div class="mt-8 pt-6 border-t border-white/10 text-center"><p class="text-slate-500 text-xs">CIN: U35201TS2026PTC220110 | PAN: AAVCM2686A | TAN: HYDM34086D | Registered Office: H NO:- 4-84, PEESARI VARI GUDAM, Athmakur, Nalgonda, Telangana - 508111</p></div></div></footer>
+
+    <!-- WhatsApp Float (updated to real number) -->
+    <a href="https://wa.me/919247582806" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-brand-600 rounded-full flex items-center justify-center shadow-lg hover:bg-brand-700 transition z-50" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp text-white text-2xl"></i></a>
+    <button id="scroll-top" class="fixed bottom-6 left-6 w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center shadow-lg hover:bg-gold-600 transition z-50 hidden"><i class="fa-solid fa-arrow-up text-ink-900"></i></button>
+    <script src="js/script.js"></script>
+    <script>
+        const s=document.getElementById('scroll-top');
+        window.addEventListener('scroll',()=>{s.classList.toggle('hidden',window.scrollY<=300)});
+        s.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+        const menuBtn=document.getElementById('menu-btn'), mobileMenu=document.getElementById('mobile-menu');
+        if(menuBtn&&mobileMenu){menuBtn.addEventListener('click',()=>mobileMenu.classList.toggle('hidden'));}
+
+        const form=document.getElementById('contact-form'), ok=document.getElementById('form-success');
+        if(form){form.addEventListener('submit',function(e){
+            e.preventDefault();
+            ok.classList.add('show');
+            ok.scrollIntoView({behavior:'smooth',block:'center'});
+            form.reset();
+            setTimeout(()=>ok.classList.remove('show'),6000);
+        });}
+    </script>
+</body>
+</html>

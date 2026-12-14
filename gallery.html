@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Mathsyagiri Bio Energy</title>
+    <meta name="description" content="Mathsyagiri Bio Energy Gallery - CBG plant infrastructure, project blueprint, advanced bio-methanisation technology, MoU & partnership ceremonies, events & team. Part of India's largest decentralized CBG platform.">
+    <link rel="icon" type="image/jpeg" href="assets/images/Matshyagiri%20logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: {
+            'brand-50':'#f0fdfa','brand-100':'#ccfbf1','brand-200':'#99f6e4','brand-500':'#14b8a6',
+            'brand-600':'#0d9488','brand-700':'#0f766e','brand-900':'#134e4a',
+            'gold-300':'#fcd34d','gold-400':'#fbbf24','gold-500':'#f59e0b','gold-600':'#d97706',
+            'ink-800':'#111c2e','ink-900':'#0b1220' }}}}
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .ticker-wrap { width:100%; overflow:hidden; background:#0b1220; padding:8px 0; }
+        .ticker { display:inline-block; white-space:nowrap; animation:ticker 35s linear infinite; }
+        .ticker-item { display:inline-block; padding:0 2rem; color:#e2e8f0; font-size:0.85rem; font-weight:500; }
+        .ticker-item i { color:#f59e0b; margin-right:6px; }
+        @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
+        .page-hero { background: linear-gradient(135deg, rgba(11,18,32,0.95) 0%, rgba(15,118,110,0.88) 100%), url('assets/images/hero-bg.jpg') center/cover no-repeat; }
+        .section-divider { width:60px; height:4px; background:#f59e0b; margin:0 auto 1.5rem; border-radius:2px; }
+        .nav-link.active { color:#0d9488; font-weight:600; }
+        .footer-bg { background:#0b1220; } .footer-link { color:#94a3b8; transition:color .3s; } .footer-link:hover { color:#fbbf24; }
+        .btn-gold { background:#f59e0b; color:#0b1220; padding:12px 28px; border-radius:6px; font-weight:700; display:inline-flex; align-items:center; gap:8px; transition:all .3s; }
+        .btn-gold:hover { background:#d97706; color:#fff; transform:translateY(-2px); }
+
+        /* Filter buttons */
+        .filter-btn { padding:8px 22px; border-radius:999px; border:1px solid #cbd5e1; background:#fff; color:#475569; font-size:.85rem; font-weight:600; cursor:pointer; transition:all .25s; }
+        .filter-btn:hover { border-color:#0d9488; color:#0d9488; }
+        .filter-btn.active { background:#0d9488; border-color:#0d9488; color:#fff; }
+
+        /* Gallery cards */
+        .g-card { position:relative; border-radius:16px; overflow:hidden; cursor:pointer; border:1px solid #e2e8f0; background:#fff; transition:all .3s ease; box-shadow:0 4px 14px rgba(0,0,0,0.06); }
+        .g-card:hover { transform:translateY(-6px); box-shadow:0 24px 48px rgba(13,148,136,0.22); border-color:#0d9488; }
+        .g-media { height:230px; width:100%; display:flex; align-items:center; justify-content:center; overflow:hidden; background:#f1f5f9; }
+        .g-media img { width:100%; height:100%; object-fit:cover; transition:transform .5s; }
+        .g-card:hover .g-media img { transform:scale(1.06); }
+        .g-overlay { position:absolute; inset:0; background:linear-gradient(to top, rgba(11,18,32,0.75), transparent 55%); opacity:0; transition:opacity .3s; display:flex; align-items:flex-end; padding:18px; }
+        .g-card:hover .g-overlay { opacity:1; }
+        .g-overlay span { color:#fff; font-size:.8rem; font-weight:600; }
+        .g-overlay i { color:#fbbf24; margin-right:6px; }
+        .g-placeholder { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:#0f766e; background:linear-gradient(135deg,#ccfbf1,#fef3c7); }
+        .g-placeholder i { font-size:2.6rem; opacity:.8; }
+        .g-placeholder span { font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#d97706; }
+        .g-tag { position:absolute; top:12px; left:12px; z-index:2; background:#0b1220; color:#fbbf24; font-size:.62rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; padding:5px 12px; border-radius:999px; }
+
+        /* Mini wheel (reused) */
+        .mini-wheel { position:relative; width:190px; height:190px; }
+        .mini-wheel .ring { position:absolute; inset:0; border-radius:50%;
+            background: conic-gradient(#0d9488 0deg 51.4deg, #14b8a6 51.4deg 102.8deg, #f59e0b 102.8deg 154.2deg, #0f766e 154.2deg 205.6deg, #fbbf24 205.6deg 257deg, #134e4a 257deg 308.4deg, #d97706 308.4deg 360deg);
+            box-shadow: inset 0 0 0 5px #fff; }
+        .mini-wheel .core { position:absolute; inset:55px; border-radius:50%; background:radial-gradient(circle at 35% 30%, #14b8a6, #0f766e 70%); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; border:4px solid #fff; }
+        .mini-wheel .core i { font-size:1.3rem; } .mini-wheel .core b { font-size:.5rem; margin-top:3px; }
+        .wheel-legend { display:flex; flex-wrap:wrap; gap:5px; justify-content:center; padding:10px 12px 0; }
+        .wheel-legend span { background:#fff; border:1px solid #e2e8f0; box-shadow:0 3px 8px rgba(0,0,0,.06); padding:3px 10px; border-radius:999px; font-size:.62rem; font-weight:700; color:#0f766e; white-space:nowrap; display:inline-flex; align-items:center; gap:5px; }
+        .wheel-legend i { color:#f59e0b; }
+
+        /* Sticky action bar (Atirath platform CTA bar, teal theme) */
+        .action-bar { background:#0d9488; }
+        .action-pill { display:inline-flex; align-items:center; gap:8px; color:#fff; font-size:.82rem; font-weight:600; padding:8px 16px; border-radius:6px; transition:all .3s; }
+        .action-pill:hover { background:#0f766e; }
+        .action-pill.solid { background:#0b1220; }
+        .action-pill.solid:hover { background:#134e4a; }
+
+        /* Lightbox */
+        #lightbox { position:fixed; inset:0; z-index:100; background:rgba(11,18,32,0.92); display:none; align-items:center; justify-content:center; padding:20px; }
+        #lightbox.open { display:flex; animation:lbIn .25s ease; }
+        @keyframes lbIn { from{opacity:0;} to{opacity:1;} }
+        .lb-box { background:#fff; border-radius:18px; max-width:880px; width:100%; max-height:88vh; overflow:auto; position:relative; }
+        .lb-media { background:#0f172a; display:flex; align-items:center; justify-content:center; min-height:320px; padding:16px; border-radius:18px 18px 0 0; }
+        .lb-media img { max-width:100%; max-height:60vh; object-fit:contain; border-radius:8px; }
+        .lb-bar { display:flex; justify-content:space-between; align-items:center; padding:16px 22px; gap:12px; flex-wrap:wrap; }
+        .lb-close, .lb-nav { width:42px; height:42px; border-radius:50%; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all .25s; }
+        .lb-close { position:absolute; top:12px; right:12px; background:rgba(255,255,255,.15); color:#fff; } .lb-close:hover { background:#f59e0b; color:#0b1220; }
+        .lb-nav { background:#0d9488; color:#fff; } .lb-nav:hover { background:#0f766e; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Ticker (merged with Atirath Holdings platform info) -->
+    <div class="ticker-wrap"><div class="ticker">
+        <span class="ticker-item"><i class="fa-solid fa-images"></i> Explore Our Journey</span>
+        <span class="ticker-item"><i class="fa-solid fa-industry"></i> 20 TPD CBG Plant, Nalgonda</span>
+        <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-users"></i> 15,000+ Rural Jobs Created</span>
+        <span class="ticker-item"><i class="fa-solid fa-recycle"></i> Agri-Residue to Clean Fuel</span>
+        <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+        <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-leaf"></i> CIN: U35201TS2026PTC220110</span>
+        <span class="ticker-item"><i class="fa-solid fa-images"></i> Explore Our Journey</span>
+        <span class="ticker-item"><i class="fa-solid fa-industry"></i> 20 TPD CBG Plant, Nalgonda</span>
+        <span class="ticker-item"><i class="fa-solid fa-bolt"></i> 50 Plants - 1,000 TPD Capacity Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-handshake"></i> MoUs with AP &amp; Telangana</span>
+        <span class="ticker-item"><i class="fa-solid fa-users"></i> 15,000+ Rural Jobs Created</span>
+        <span class="ticker-item"><i class="fa-solid fa-recycle"></i> Agri-Residue to Clean Fuel</span>
+        <span class="ticker-item"><i class="fa-solid fa-seedling"></i> SATAT Scheme Aligned</span>
+        <span class="ticker-item"><i class="fa-solid fa-globe"></i> India's Largest Decentralized CBG Platform</span>
+        <span class="ticker-item"><i class="fa-solid fa-leaf"></i> CIN: U35201TS2026PTC220110</span>
+    </div></div>
+
+    <!-- Nav -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md border-b border-slate-100"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between h-20 items-center">
+        <div class="flex items-center gap-3"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-12 h-12 rounded-full object-contain ring-1 ring-brand-100"><div><h1 class="text-lg font-bold text-ink-900 leading-tight">MATHSYAGIRI</h1><p class="text-xs text-brand-600 font-medium tracking-wide">BIO ENERGY PVT LTD</p></div></div>
+        <div class="hidden lg:flex items-center space-x-8">
+            <a href="index.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Home</a>
+            <a href="about.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Profile</a>
+            <a href="solutions.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">CBG Plant</a>
+            <a href="sustainability.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Careers</a>
+            <a href="gallery.html" class="nav-link active text-gray-700 hover:text-brand-600 transition text-sm font-medium">Gallery</a>
+            <a href="contact.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Contact</a>
+            <a href="contact.html" class="btn-gold text-sm">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <button id="menu-btn" class="lg:hidden text-gray-700"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div></div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t px-4 py-4 space-y-3">
+        <a href="index.html" class="block text-gray-700 font-medium">Home</a><a href="about.html" class="block text-gray-700 font-medium">Profile</a><a href="solutions.html" class="block text-gray-700 font-medium">CBG Plant</a><a href="sustainability.html" class="block text-gray-700 font-medium">Careers</a><a href="gallery.html" class="block text-brand-600 font-bold">Gallery</a><a href="contact.html" class="block text-gray-700 font-medium">Contact</a>
+    </div></nav>
+
+    <!-- Hero -->
+    <section class="page-hero py-20"><div class="max-w-7xl mx-auto px-4 text-center text-white">
+        <nav class="text-sm text-slate-300 mb-4"><a href="index.html" class="hover:text-gold-400 transition">Home</a><span class="mx-2">/</span><span class="text-gold-400 font-medium">Gallery</span></nav>
+        <h1 class="text-4xl md:text-5xl font-black mb-4">Our <span class="text-gold-400">Gallery</span></h1>
+        <div class="w-16 h-1 bg-gold-400 mx-auto mb-5 rounded-full"></div>
+        <p class="text-slate-200 max-w-2xl mx-auto text-lg">Explore the Mathsyagiri journey through images — plant infrastructure, technology blueprints, MoU &amp; partnership ceremonies, events &amp; the people behind the mission.</p>
+    </div></section>
+
+    <!-- Filters -->
+    <section class="pt-12 pb-4 bg-white"><div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-wrap justify-center gap-3">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="plant">Plant &amp; Infrastructure</button>
+            <button class="filter-btn" data-filter="technology">Technology</button>
+            <button class="filter-btn" data-filter="events">Events &amp; Milestones</button>
+            <button class="filter-btn" data-filter="team">Team</button>
+        </div>
+    </div></section>
+
+    <!-- Gallery Grid -->
+    <section class="pb-20 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="gallery-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- 1. Plant photo (real asset) -->
+            <figure class="g-card" data-cat="plant" data-type="image" data-title="Flagship 20 TPD CBG Plant — Athmakur, Nalgonda" data-src="assets/images/hero-bg.jpg">
+                <span class="g-tag">Plant</span>
+                <div class="g-media"><img src="assets/images/hero-bg.jpg" alt="CBG Plant Infrastructure"></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">CBG Plant Infrastructure</h3><p class="text-gray-500 text-sm mt-1">Aerial view of the flagship 20 TPD Compressed Biogas facility — part of a 50-plant, 1,000 TPD platform.</p></figcaption>
+            </figure>
+
+            <!-- 2. Blueprint (SVG) -->
+            <figure class="g-card" data-cat="plant technology" data-type="html" data-title="Project Blueprint — 20 TPD Plant Layout">
+                <span class="g-tag">Blueprint</span>
+                <div class="g-media p-4 bg-slate-50">
+                    <svg viewBox="0 0 800 520" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plant layout">
+                        <rect x="10" y="10" width="780" height="500" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+                        <rect x="10" y="10" width="780" height="42" rx="14" fill="#0f766e"/>
+                        <text x="400" y="37" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" font-family="Arial">MATHSYAGIRI BIO ENERGY — CBG PLANT LAYOUT (20 TPD)</text>
+                        <circle cx="140" cy="150" r="52" fill="#14b8a6" stroke="#0f766e" stroke-width="4"/>
+                        <circle cx="260" cy="150" r="52" fill="#14b8a6" stroke="#0f766e" stroke-width="4"/>
+                        <circle cx="200" cy="255" r="52" fill="#0d9488" stroke="#0f766e" stroke-width="4"/>
+                        <circle cx="200" cy="255" r="20" fill="#fbbf24" stroke="#d97706" stroke-width="3"/>
+                        <rect x="430" y="80" width="160" height="85" rx="8" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/><text x="510" y="128" text-anchor="middle" fill="#0f766e" font-size="13" font-weight="700" font-family="Arial">Upgradation</text>
+                        <rect x="430" y="185" width="160" height="80" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="510" y="230" text-anchor="middle" fill="#d97706" font-size="13" font-weight="700" font-family="Arial">Compression</text>
+                        <rect x="430" y="285" width="160" height="80" rx="8" fill="#f59e0b" stroke="#d97706" stroke-width="2"/><text x="510" y="330" text-anchor="middle" fill="#fff" font-size="13" font-weight="800" font-family="Arial">Bio-CNG Bottling</text>
+                        <rect x="620" y="80" width="150" height="85" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="695" y="128" text-anchor="middle" fill="#0f766e" font-size="13" font-weight="700" font-family="Arial">ETP</text>
+                        <rect x="620" y="185" width="150" height="80" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="695" y="230" text-anchor="middle" fill="#d97706" font-size="13" font-weight="700" font-family="Arial">Bio-Manure</text>
+                        <rect x="620" y="285" width="150" height="80" rx="8" fill="#0b1220"/><text x="695" y="330" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="Arial">Admin Block</text>
+                        <rect x="45" y="410" width="300" height="70" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="195" y="450" text-anchor="middle" fill="#0f766e" font-size="13" font-weight="700" font-family="Arial">Feedstock Storage Yard</text>
+                    </svg>
+                </div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Project Blueprint</h3><p class="text-gray-500 text-sm mt-1">Master layout: digesters, upgradation, compression &amp; bottling zones.</p></figcaption>
+            </figure>
+
+            <!-- 3. Feedstock wheel with labels (matches Atirath "Advanced CBG Technology" diagram) -->
+            <figure class="g-card" data-cat="technology" data-type="html" data-title="Advanced CBG Technology — Multi-Feedstock Co-Digestion">
+                <span class="g-tag">Technology</span>
+                <div class="g-media" style="height:auto; min-height:230px; flex-direction:column; padding:18px 10px 14px;">
+                    <div class="mini-wheel"><div class="ring"></div><div class="core"><i class="fa-solid fa-database"></i><b>CBG DIGESTER</b></div></div>
+                    <div class="wheel-legend">
+                        <span><i class="fa-solid fa-seedling"></i> Napier Grass</span>
+                        <span><i class="fa-solid fa-wheat-awn"></i> Agri Residue</span>
+                        <span><i class="fa-solid fa-cow"></i> Animal Waste</span>
+                        <span><i class="fa-solid fa-jar"></i> Press Mud</span>
+                        <span><i class="fa-solid fa-bottle-droplet"></i> Spent Wash</span>
+                        <span><i class="fa-solid fa-trash-can"></i> Municipal Waste</span>
+                    </div>
+                </div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Advanced CBG Technology</h3><p class="text-gray-500 text-sm mt-1">Multi-feedstock co-digestion: Napier grass, bagasse, dung, press mud, spent wash &amp; more.</p></figcaption>
+            </figure>
+
+            <!-- 4. MoU Signing Ceremony -->
+            <figure class="g-card" data-cat="events" data-type="html" data-title="MoU Signing Ceremony — Government of Telangana">
+                <span class="g-tag">Event</span>
+                <div class="g-media"><div class="g-placeholder"><i class="fa-solid fa-file-signature"></i><span>Photo Coming Soon</span></div></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">MoU Signing Ceremony</h3><p class="text-gray-500 text-sm mt-1">MoUs with AP &amp; Telangana governments and OMCs for CBG offtake — drop your photo here.</p></figcaption>
+            </figure>
+
+            <!-- 5. Partnership Ceremony (from Atirath gallery) -->
+            <figure class="g-card" data-cat="events" data-type="html" data-title="Partnership Ceremony — Bioenergy Partners Summit">
+                <span class="g-tag">Event</span>
+                <div class="g-media"><div class="g-placeholder"><i class="fa-solid fa-handshake"></i><span>Photo Coming Soon</span></div></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Partnership Ceremony</h3><p class="text-gray-500 text-sm mt-1">Strategic partnerships driving India's largest decentralized CBG platform.</p></figcaption>
+            </figure>
+
+            <!-- 6. Awards placeholder -->
+            <figure class="g-card" data-cat="events" data-type="html" data-title="Awards & Recognition">
+                <span class="g-tag">Event</span>
+                <div class="g-media"><div class="g-placeholder"><i class="fa-solid fa-trophy"></i><span>Photo Coming Soon</span></div></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Awards &amp; Recognition</h3><p class="text-gray-500 text-sm mt-1">Industry summits &amp; recognition milestones on the clean-energy journey.</p></figcaption>
+            </figure>
+
+            <!-- 7. Community / Rural Livelihoods (Atirath impact theme) -->
+            <figure class="g-card" data-cat="events team" data-type="html" data-title="Community & Rural Livelihoods — 15,000+ Jobs">
+                <span class="g-tag">Impact</span>
+                <div class="g-media"><div class="g-placeholder"><i class="fa-solid fa-people-group"></i><span>Photo Coming Soon</span></div></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Community &amp; Livelihoods</h3><p class="text-gray-500 text-sm mt-1">15,000+ rural jobs across biomass collection, farming &amp; plant operations.</p></figcaption>
+            </figure>
+
+            <!-- 8. Leadership Team -->
+            <figure class="g-card" data-cat="team" data-type="html" data-title="Our Leadership Team">
+                <span class="g-tag">Team</span>
+                <div class="g-media"><div class="g-placeholder"><i class="fa-solid fa-user-tie"></i><span>Photo Coming Soon</span></div></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Our Leadership Team</h3><p class="text-gray-500 text-sm mt-1">The directors driving Mathsyagiri's clean-energy mission.</p></figcaption>
+            </figure>
+
+            <!-- 9. Logo / Brand -->
+            <figure class="g-card" data-cat="team" data-type="image" data-title="Mathsyagiri Bio Energy — Brand Identity" data-src="assets/images/Matshyagiri%20logo.jpeg">
+                <span class="g-tag">Brand</span>
+                <div class="g-media bg-slate-50 p-8"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Company Logo" style="object-fit:contain;"></div>
+                <div class="g-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Click to enlarge</span></div>
+                <figcaption class="p-5"><h3 class="font-bold text-ink-900">Brand Identity</h3><p class="text-gray-500 text-sm mt-1">The flame of energy, the leaf of sustainability.</p></figcaption>
+            </figure>
+
+        </div>
+        <p class="text-center text-gray-500 text-sm mt-10"><i class="fa-solid fa-circle-info mr-1"></i> To add real photos: drop files into <code class="bg-slate-100 px-2 py-0.5 rounded">assets/images/gallery/</code> and replace the placeholder figures (e.g. <code class="bg-slate-100 px-2 py-0.5 rounded">mou-ceremony.jpg</code>, <code class="bg-slate-100 px-2 py-0.5 rounded">partnership.jpg</code>, <code class="bg-slate-100 px-2 py-0.5 rounded">plant-aerial.jpg</code>).</p>
+    </div></section>
+
+    <!-- Action Bar (from Atirath platform) -->
+    <div class="action-bar">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-2">
+                <a href="contact.html" class="action-pill"><i class="fa-solid fa-file-lines"></i> Plant Inquiry</a>
+                <a href="contact.html" class="action-pill"><i class="fa-solid fa-handshake"></i> Partnership</a>
+                <a href="contact.html" class="action-pill solid">Get In Touch <i class="fa-solid fa-angles-right"></i></a>
+                <a href="contact.html" class="action-pill solid">Apply Now <i class="fa-solid fa-angles-right"></i></a>
+            </div>
+            <div class="flex gap-2">
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-facebook-f text-white text-sm"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-twitter text-white text-sm"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-instagram text-white text-sm"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-linkedin-in text-white text-sm"></i></a>
+                <a href="#" class="w-8 h-8 bg-white/15 rounded-full flex items-center justify-center hover:bg-white/30 transition"><i class="fa-brands fa-youtube text-white text-sm"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" role="dialog" aria-modal="true">
+        <div class="lb-box">
+            <button class="lb-close" id="lb-close" aria-label="Close"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <div class="lb-media" id="lb-media"></div>
+            <div class="lb-bar">
+                <h3 id="lb-title" class="font-bold text-ink-900"></h3>
+                <div class="flex gap-2">
+                    <button class="lb-nav" id="lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="lb-nav" id="lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-bg text-white pt-16 pb-8"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"><div><div class="flex items-center gap-3 mb-4"><img src="assets/images/Matshyagiri%20logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-11 h-11 rounded-full object-contain bg-white p-1"><div><h4 class="font-bold text-white">MATHSYAGIRI</h4><p class="text-xs text-slate-400">BIO ENERGY PVT LTD</p></div></div><p class="text-slate-400 text-sm leading-relaxed mb-4">A clean fuel energy company committed to redefining the manufacturing &amp; distribution of alternative future energy.</p><div class="flex gap-3"><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-facebook-f text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-twitter text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-instagram text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-linkedin-in text-sm"></i></a><a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-600 transition"><i class="fa-brands fa-youtube text-sm"></i></a></div></div><div><h4 class="font-bold text-white mb-4">Quick Links</h4><ul class="space-y-2 text-sm"><li><a href="solutions.html" class="footer-link">CBG Manufacturing Plant</a></li><li><a href="about.html" class="footer-link">Profile</a></li><li><a href="solutions.html" class="footer-link">Napier Grass</a></li><li><a href="sustainability.html" class="footer-link">Viksit Bharat Scheme</a></li></ul></div><div><h4 class="font-bold text-white mb-4">Company</h4><ul class="space-y-2 text-sm"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="about.html" class="footer-link">Leadership</a></li><li><a href="sustainability.html" class="footer-link">Careers</a></li><li><a href="contact.html" class="footer-link">Contact Us</a></li></ul></div><div><h4 class="font-bold text-white mb-4">Legal</h4><ul class="space-y-2 text-sm"><li><a href="#" class="footer-link">Privacy Policy</a></li><li><a href="#" class="footer-link">Terms of Service</a></li><li><a href="#" class="footer-link">CSR Policy</a></li><li><a href="#" class="footer-link">Partnership Policy</a></li></ul></div></div><div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"><p class="text-slate-400 text-sm">&copy; 2026 Mathsyagiri Bio Energy Private Limited. All rights reserved.</p><p class="text-slate-400 text-sm">Made with <i class="fa-solid fa-heart text-gold-500"></i> for a greener India</p></div><div class="mt-8 pt-6 border-t border-white/10 text-center"><p class="text-slate-500 text-xs">CIN: U35201TS2026PTC220110 | PAN: AAVCM2686A | TAN: HYDM34086D | Registered Office: H NO:- 4-84, PEESARI VARI GUDAM, Athmakur, Nalgonda, Telangana - 508111</p></div></div></footer>
+
+    <a href="https://wa.me/919876543210" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-brand-600 rounded-full flex items-center justify-center shadow-lg hover:bg-brand-700 transition z-50"><i class="fa-brands fa-whatsapp text-white text-2xl"></i></a>
+    <button id="scroll-top" class="fixed bottom-6 left-6 w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center shadow-lg hover:bg-gold-600 transition z-50 hidden"><i class="fa-solid fa-arrow-up text-ink-900"></i></button>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Scroll top
+        const s=document.getElementById('scroll-top');
+        window.addEventListener('scroll',()=>{s.classList.toggle('hidden',window.scrollY<=300)});
+        s.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+        // Mobile menu fallback (works even if js/script.js is not loaded)
+        const menuBtn=document.getElementById('menu-btn');
+        const mobileMenu=document.getElementById('mobile-menu');
+        if(menuBtn&&mobileMenu){menuBtn.addEventListener('click',()=>mobileMenu.classList.toggle('hidden'));}
+
+        // Filters
+        const cards=[...document.querySelectorAll('.g-card')];
+        document.querySelectorAll('.filter-btn').forEach(btn=>{
+            btn.addEventListener('click',()=>{
+                document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+                btn.classList.add('active');
+                const f=btn.dataset.filter;
+                cards.forEach(c=>{
+                    const show = f==='all' || c.dataset.cat.includes(f);
+                    c.style.display = show ? '' : 'none';
+                });
+            });
+        });
+
+        // Lightbox
+        const lb=document.getElementById('lightbox'), lbMedia=document.getElementById('lb-media'), lbTitle=document.getElementById('lb-title');
+        let visible=[], idx=0;
+        function render(i){
+            idx=(i+visible.length)%visible.length;
+            const el=visible[idx];
+            lbTitle.textContent=el.dataset.title;
+            if(el.dataset.type==='image'){
+                lbMedia.innerHTML='<img src="'+el.dataset.src+'" alt="">';
+            } else {
+                const media=el.querySelector('.g-media').cloneNode(true);
+                media.style.height='52vh'; media.style.width='100%';
+                lbMedia.innerHTML=''; lbMedia.appendChild(media);
+            }
+        }
+        cards.forEach(card=>card.addEventListener('click',()=>{
+            visible=cards.filter(c=>c.style.display!=='none');
+            render(visible.indexOf(card));
+            lb.classList.add('open'); document.body.style.overflow='hidden';
+        }));
+        document.getElementById('lb-close').onclick=()=>{lb.classList.remove('open');document.body.style.overflow='';};
+        document.getElementById('lb-prev').onclick=()=>render(idx-1);
+        document.getElementById('lb-next').onclick=()=>render(idx+1);
+        lb.addEventListener('click',e=>{if(e.target===lb){lb.classList.remove('open');document.body.style.overflow='';}});
+        document.addEventListener('keydown',e=>{
+            if(!lb.classList.contains('open'))return;
+            if(e.key==='Escape'){lb.classList.remove('open');document.body.style.overflow='';}
+            if(e.key==='ArrowLeft')render(idx-1);
+            if(e.key==='ArrowRight')render(idx+1);
+        });
+    </script>
+</body>
+</html>

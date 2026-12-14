@@ -1,0 +1,13 @@
+{
+  "name": "mathsyagiri-bio-energy",
+  "version": "1.0.0",
+  "description": "Mathsyagiri Bio Energy Official Website",
+  "scripts": {
+    "dev": "npx vite",
+    "start": "npx serve .",
+    "build": "echo 'Static site ready for deployment'"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
