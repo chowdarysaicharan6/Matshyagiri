@@ -4,101 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mathsyagiri Bio Energy | Powering India's Clean Energy Transition</title>
-    <meta name="description" content="Mathsyagiri Bio Energy Pvt Ltd - Leading CBG, Bio-Methanisation & Bio-CNG Bottling company in Telangana. Part of the Atirath Holdings CBG Platform. CIN: U35201TS2026PTC220110">
-    <!-- Favicon using your logo -->
+    <meta name="description" content="Mathsyagiri Bio Energy Pvt Ltd - Leading CBG, Bio-Methanisation & Bio-CNG Bottling company in Telangana.">
     <link rel="icon" type="image/jpeg" href="assets/images/Matshyagiri logo.jpeg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
         tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        // PREMIUM THEME: Teal + Gold + Slate
-                        'brand-50': '#f0fdfa',
-                        'brand-100': '#ccfbf1',
-                        'brand-200': '#99f6e4',
-                        'brand-500': '#14b8a6',
-                        'brand-600': '#0d9488',
-                        'brand-700': '#0f766e',
-                        'brand-900': '#134e4a',
-                        'gold-300': '#fcd34d',
-                        'gold-400': '#fbbf24',
-                        'gold-500': '#f59e0b',
-                        'gold-600': '#d97706',
-                        'ink-800': '#111c2e',
-                        'ink-900': '#0b1220',
-                    }
-                }
-            }
+            theme: { extend: { colors: {
+                'brand-50': '#f0fdfa', 'brand-100': '#ccfbf1', 'brand-200': '#99f6e4',
+                'brand-500': '#14b8a6', 'brand-600': '#0d9488', 'brand-700': '#0f766e', 'brand-900': '#134e4a',
+                'gold-300': '#fcd34d', 'gold-400': '#fbbf24', 'gold-500': '#f59e0b', 'gold-600': '#d97706',
+                'ink-800': '#111c2e', 'ink-900': '#0b1220',
+            }}}
         }
     </script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-        body { font-family: 'Inter', sans-serif; }
-
-        /* Ticker */
-        .ticker-wrap { width: 100%; overflow: hidden; background: #0b1220; padding: 8px 0; }
-        .ticker { display: inline-block; white-space: nowrap; animation: ticker 35s linear infinite; }
-        .ticker-item { display: inline-block; padding: 0 2rem; color: #e2e8f0; font-size: 0.85rem; font-weight: 500; }
-        .ticker-item i { color: #f59e0b; margin-right: 6px; }
-        @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-
-        /* Hero - dark slate + teal overlay */
-        .hero-section {
-            background: linear-gradient(135deg, rgba(11,18,32,0.93) 0%, rgba(15,118,110,0.82) 100%),
-                        url('assets/images/hero-bg.jpg') center/cover no-repeat;
-            min-height: 85vh;
-        }
-
-        .section-divider { width: 60px; height: 4px; background: #f59e0b; margin: 0 auto 1.5rem; border-radius: 2px; }
-
-        .value-card { transition: all 0.3s ease; border: 1px solid #e5e7eb; }
-        .value-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(13,148,136,0.18); border-color: #0d9488; }
-
-        .icon-circle { width: 56px; height: 56px; background: #ccfbf1; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; }
-        .icon-circle i { color: #0d9488; font-size: 1.4rem; }
-        .icon-circle.gold { background: #fef3c7; }
-        .icon-circle.gold i { color: #d97706; }
-
-        .stat-number { font-size: 2rem; font-weight: 800; color: #134e4a; line-height: 1; }
-        .stat-label { font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 4px; }
-
-        .btn-primary { background: #0d9488; color: white; padding: 12px 28px; border-radius: 6px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; }
-        .btn-primary:hover { background: #0f766e; transform: translateY(-2px); }
-        .btn-gold { background: #f59e0b; color: #0b1220; padding: 12px 28px; border-radius: 6px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; }
-        .btn-gold:hover { background: #d97706; color: white; transform: translateY(-2px); }
-        .btn-secondary { background: transparent; color: white; padding: 12px 28px; border-radius: 6px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; border: 2px solid rgba(255,255,255,0.6); transition: all 0.3s; }
-        .btn-secondary:hover { background: white; color: #0f766e; border-color: white; }
-
-        .nav-link.active { color: #0d9488; font-weight: 600; }
-
-        .about-img-wrapper { border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.18); border: 1px solid #e2e8f0; }
-        .vm-card { background: white; border-radius: 12px; padding: 2rem; border-top: 4px solid #0d9488; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
-
-        .footer-bg { background: #0b1220; }
-        .footer-link { color: #94a3b8; transition: color 0.3s; }
-        .footer-link:hover { color: #fbbf24; }
-
-        /* Green/Teal CTA action bar (from Atirath platform) */
-        .cta-bar { background: linear-gradient(90deg, #0f766e 0%, #0d9488 100%); }
-        .cta-bar a { color: white; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 6px; transition: background 0.3s; }
-        .cta-bar a:hover { background: rgba(255,255,255,0.15); }
-
-        /* Hero image caption */
-        .hero-card-img { position: relative; }
-        .hero-card-img .caption {
-            position: absolute; bottom: 0; left: 0; right: 0;
-            background: linear-gradient(transparent, rgba(11,18,32,0.85));
-            color: white; font-weight: 700; padding: 2.5rem 1.25rem 1rem;
-            display: flex; align-items: center; gap: 10px; border-radius: 0 0 12px 12px;
-        }
-    </style>
 </head>
 <body class="bg-white">
 
-    <!-- Top Ticker Bar (merged with Atirath Holdings platform info) -->
+    <!-- Top Ticker Bar -->
     <div class="ticker-wrap">
         <div class="ticker">
             <span class="ticker-item"><i class="fa-solid fa-industry"></i> Bio-Gas / Bio-Methanisation / Bio-CNG Bottling</span>
@@ -123,57 +47,60 @@
     </div>
 
     <!-- Navigation -->
-    <nav class="sticky top-0 z-50 bg-white shadow-md border-b border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 items-center">
-                <div class="flex items-center gap-3">
-                    <img src="assets/images/Matshyagiri logo.jpeg" alt="Mathsyagiri Bio Energy Logo" class="w-12 h-12 rounded-full object-contain ring-1 ring-brand-100">
-                    <div>
-                        <h1 class="text-lg font-bold text-ink-900 leading-tight">MATHSYAGIRI</h1>
-                        <p class="text-xs text-brand-600 font-medium tracking-wide">BIO ENERGY PVT LTD</p>
-                    </div>
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <img src="assets/images/Matshyagiri logo.jpeg" alt="Mathsyagiri Bio Energy Logo">
+                <div>
+                    <div class="name">MATHSYAGIRI</div>
+                    <div class="sub">BIO ENERGY PVT LTD</div>
                 </div>
-                <div class="hidden lg:flex items-center space-x-8">
-                    <a href="index.html" class="nav-link active text-gray-700 hover:text-brand-600 transition text-sm font-medium">Home</a>
-                    <a href="about.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Profile</a>
-                    <a href="solutions.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">CBG Plant</a>
-                    <a href="sustainability.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Careers</a>
-                    <a href="gallery.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Gallery</a>
-                    <a href="contact.html" class="nav-link text-gray-700 hover:text-brand-600 transition text-sm font-medium">Contact</a>
-                </div>
-                <button id="menu-btn" class="lg:hidden text-gray-700"><i class="fa-solid fa-bars text-2xl"></i></button>
             </div>
+
+            <div class="desktop-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">Profile</a>
+                <a href="solutions.html" class="nav-link">CBG Plant</a>
+                <a href="sustainability.html" class="nav-link">Careers</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+            <button id="menu-btn" aria-controls="mobile-menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t px-4 py-4 space-y-3">
-            <a href="index.html" class="block text-gray-700 font-medium">Home</a>
-            <a href="about.html" class="block text-gray-700 font-medium">Profile</a>
-            <a href="solutions.html" class="block text-gray-700 font-medium">CBG Plant</a>
-            <a href="gallery.html" class="block text-gray-700 font-medium">Gallery</a>
-            <a href="sustainability.html" class="block text-gray-700 font-medium">Careers</a>
-            <a href="contact.html" class="block text-gray-700 font-medium">Contact</a>
+
+        <div id="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">Profile</a>
+            <a href="solutions.html">CBG Plant</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="sustainability.html">Careers</a>
+            <a href="contact.html">Contact</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero-section flex items-center">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 w-full">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="text-white space-y-6">
                     <div class="inline-block bg-white/10 backdrop-blur border border-white/20 px-4 py-2 rounded-full text-sm font-medium">
                         <i class="fa-solid fa-award text-gold-400 mr-2"></i> Incorporated July 2026 | Telangana, India
                     </div>
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight">
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-tight">
                         Powering India's<br>
                         <span class="text-gold-400">Clean Energy Transition</span>
                     </h1>
-                    <p class="text-lg text-slate-200 max-w-lg leading-relaxed">
+                    <p class="text-base sm:text-lg text-slate-200 max-w-lg leading-relaxed">
                         Mathsyagiri Bio Energy engineers, develops and operates utility-scale Compressed Bio Gas (CBG) plants, converting agricultural residues and organic waste into certified high-purity green transport fuel.
                     </p>
-                    <div class="flex flex-wrap gap-4 pt-2">
+                    <div class="flex flex-wrap gap-3 sm:gap-4 pt-2">
                         <a href="solutions.html" class="btn-gold">Explore More <i class="fa-solid fa-arrow-right"></i></a>
                         <a href="about.html" class="btn-secondary">Our Profile <i class="fa-solid fa-play"></i></a>
                     </div>
-                    <div class="flex flex-wrap gap-8 pt-8 border-t border-white/20">
+                    <div class="flex flex-wrap gap-6 sm:gap-8 pt-8 border-t border-white/20">
                         <div><div class="stat-number text-white">1000+</div><div class="stat-label text-slate-300">TPD Capacity</div></div>
                         <div><div class="stat-number text-white">100%</div><div class="stat-label text-slate-300">Green Energy</div></div>
                         <div><div class="stat-number text-white">15000+</div><div class="stat-label text-slate-300">Rural Jobs</div></div>
@@ -202,7 +129,7 @@
         </div>
     </section>
 
-    <!-- Impact Stats Band (from Atirath platform figures) -->
+    <!-- Impact Stats Band -->
     <section class="py-14 bg-white border-b border-slate-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
@@ -291,7 +218,7 @@
         </div>
     </section>
 
-    <!-- Feedstock: Napier Grass (added from Atirath platform) -->
+    <!-- Feedstock: Napier Grass -->
     <section class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-16 items-center">
@@ -340,7 +267,7 @@
     <section class="py-20 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-ink-900">Strategic Alignment with India's Energy Transition</h2>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-ink-900">Strategic Alignment with India's Energy Transition</h2>
                 <div class="section-divider mt-4"></div>
                 <p class="text-gray-600 max-w-2xl mx-auto">Contributing to national renewable energy and sustainability goals</p>
             </div>
@@ -376,7 +303,7 @@
                 <div class="section-divider mt-4"></div>
                 <p class="text-gray-600">Have questions? Reach out to us</p>
             </div>
-            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 border border-slate-100">
+            <div class="bg-white rounded-2xl shadow-xl p-6 sm:p-8 md:p-12 border border-slate-100">
                 <h3 class="text-2xl font-bold text-ink-900 text-center mb-8">Send Us a Message</h3>
                 <form id="contact-form" class="space-y-6">
                     <div class="grid md:grid-cols-2 gap-6">
@@ -394,7 +321,7 @@
         </div>
     </section>
 
-    <!-- Green CTA Action Bar (from Atirath platform) -->
+    <!-- Green CTA Action Bar -->
     <div class="cta-bar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2 py-2">
             <div class="flex flex-wrap items-center gap-1">
@@ -479,21 +406,5 @@
     <button id="scroll-top" class="fixed bottom-6 left-6 w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center shadow-lg hover:bg-gold-600 transition z-50 hidden"><i class="fa-solid fa-arrow-up text-ink-900"></i></button>
 
     <script src="js/script.js"></script>
-    <script>
-        // Scroll to top
-        const scrollTopBtn = document.getElementById('scroll-top');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 300) scrollTopBtn.classList.remove('hidden');
-            else scrollTopBtn.classList.add('hidden');
-        });
-        scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-
-        // Mobile menu fallback (works even if js/script.js is not loaded)
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        if (menuBtn && mobileMenu) {
-            menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-        }
-    </script>
 </body>
 </html>
